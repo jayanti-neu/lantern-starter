@@ -1,0 +1,475 @@
+{
+  "id": "psalm-117",
+  "type": "psalm",
+  "psalmNumber": 117,
+  "title": "A Call to All Nations",
+  "stage": 1,
+  "order": 10,
+  "published": true,
+  "description": "The shortest Psalm in the entire Bible — two verses, seventeen Hebrew words. Its brevity is deceptive. It makes the most universal claim in the Psalter: every nation, every people, called to praise the God of Israel. You have learned every word in this Psalm. Now read it.",
+  "note": "Psalm 117 sits at the exact center of the Bible — the shortest chapter surrounded by the longest. Psalm 119 (the longest) is just two Psalms away. Psalm 116 before it and Psalm 118 after it are both longer. The placement feels intentional — a pause, a breath, a two-verse summary of everything the Psalter is about.",
+
+  "verses": [
+    {
+      "verseNumber": 1,
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "english": "Praise the LORD, all nations — acclaim him, all peoples",
+      "words": [
+        {
+          "hebrew": "הַלְלוּ",
+          "transliteration": "hal-LU",
+          "meaning": "praise! (command to a group)",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "LU", "stressed": true }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to boast, to praise loudly",
+          "rootFamily": [
+            {
+              "hebrew": "תְּהִלָּה",
+              "transliteration": "te-hil-LAH",
+              "meaning": "praise, song of praise"
+            },
+            {
+              "hebrew": "הַלְלוּיָהּ",
+              "transliteration": "hal-le-lu-YAH",
+              "meaning": "praise the LORD"
+            },
+            {
+              "hebrew": "הִלֵּל",
+              "transliteration": "hil-LEL",
+              "meaning": "he praised"
+            }
+          ],
+          "grammarNote": "Command form (imperative) directed at a group — the וּ ending marks a plural command. The base form of the verb is הָלַל. You will learn verb commands fully in Stage 2.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "The Psalm opens with a command rather than an invitation — not come and praise but simply praise. The imperative form carries urgency. Praise is not presented as an option."
+            }
+          ]
+        },
+        {
+          "hebrew": "אֶת",
+          "transliteration": "et",
+          "meaning": "direct object marker — untranslated",
+          "syllables": [{ "text": "et", "stressed": false }],
+          "root": "א-ת",
+          "rootMeaning": "direct object marker",
+          "rootFamily": [],
+          "grammarNote": "Marks יְהוָה as the direct object of הַלְלוּ (praise). Has no English translation. See Grammar Lesson 3.",
+          "conceptTag": "direct-object-marker",
+          "commentary": []
+        },
+        {
+          "hebrew": "יְהוָה",
+          "transliteration": "Adonai",
+          "meaning": "the LORD",
+          "syllables": [
+            { "text": "a", "stressed": false },
+            { "text": "do", "stressed": false },
+            { "text": "NAI", "stressed": true }
+          ],
+          "root": "ה-ו-ה",
+          "rootMeaning": "to be, to exist — the name implies the self-existent one",
+          "rootFamily": [
+            {
+              "hebrew": "יָהּ",
+              "transliteration": "YAH",
+              "meaning": "a short form of the divine name, used in poetry"
+            },
+            {
+              "hebrew": "הָיָה",
+              "transliteration": "ha-YAH",
+              "meaning": "he was, he existed"
+            }
+          ],
+          "grammarNote": "The sacred four-letter name — always read aloud as Adonai. Written יהוה, read אֲדֹנָי. Direct object of הַלְלוּ, marked by the preceding אֶת.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "The name יְהוָה expresses God's eternal existence — he was, he is, he will be. It is the name that cannot be pronounced as written because no human articulation can contain what it signifies."
+            }
+          ]
+        },
+        {
+          "hebrew": "כָּל",
+          "transliteration": "kol",
+          "meaning": "all, every",
+          "syllables": [{ "text": "KOL", "stressed": true }],
+          "root": "כ-ל-ל",
+          "rootMeaning": "to include everything, to complete",
+          "rootFamily": [
+            {
+              "hebrew": "כֹּל",
+              "transliteration": "kol",
+              "meaning": "all, everything (alternate form)"
+            },
+            {
+              "hebrew": "כָּלִיל",
+              "transliteration": "ka-LIL",
+              "meaning": "complete, whole, entirely"
+            }
+          ],
+          "grammarNote": "Bound to גּוֹיִם by a maqqef (small connecting dash) — כָּל־גּוֹיִם means all nations as a single unit. כָּל appears twice in this verse, once with each group commanded to praise.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "גּוֹיִם",
+          "transliteration": "go-YIM",
+          "meaning": "nations",
+          "syllables": [
+            { "text": "go", "stressed": false },
+            { "text": "YIM", "stressed": true }
+          ],
+          "root": "ג-ו-י",
+          "rootMeaning": "nation, people defined by geography or ethnicity",
+          "rootFamily": [
+            {
+              "hebrew": "גּוֹי",
+              "transliteration": "goy",
+              "meaning": "nation (singular)"
+            },
+            {
+              "hebrew": "לְאֹם",
+              "transliteration": "le-OM",
+              "meaning": "people, nation (poetic synonym)"
+            }
+          ],
+          "grammarNote": "Masculine plural of גּוֹי (nation) — the ִים ending marks masculine plural. גּוֹיִם refers to non-Israelite nations. Contrast with עַם (people bound by covenant) which appears later in the verse as הָאֻמִּים.",
+          "conceptTag": "noun-plural",
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "The Psalm addresses גּוֹיִם (nations defined by territory) and אֻמִּים (peoples defined by shared identity) — both words together mean every category of human community without exception."
+            }
+          ]
+        },
+        {
+          "hebrew": "שַׁבְּחוּהוּ",
+          "transliteration": "shab-be-KHU-hu",
+          "meaning": "acclaim him, praise him",
+          "syllables": [
+            { "text": "shab", "stressed": false },
+            { "text": "be", "stressed": false },
+            { "text": "KHU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ש-ב-ח",
+          "rootMeaning": "to praise, to commend, to laud",
+          "rootFamily": [
+            {
+              "hebrew": "שֶׁבַח",
+              "transliteration": "SHE-vakh",
+              "meaning": "praise, commendation"
+            },
+            {
+              "hebrew": "מְשֻׁבָּח",
+              "transliteration": "me-shu-BAKH",
+              "meaning": "praised, commended"
+            }
+          ],
+          "grammarNote": "Plural command (שַׁבְּחוּ — acclaim!) with the direct object him (הוּ) built in as a suffix. The object is already inside the verb, so no separate אֶת is needed. This is the Piel stem — an intensified form of praise. You will learn the Piel in Stage 5.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "כָּל",
+          "transliteration": "kol",
+          "meaning": "all, every",
+          "syllables": [{ "text": "KOL", "stressed": true }],
+          "root": "כ-ל-ל",
+          "rootMeaning": "to include everything, to complete",
+          "rootFamily": [
+            {
+              "hebrew": "כֹּל",
+              "transliteration": "kol",
+              "meaning": "all, everything"
+            }
+          ],
+          "grammarNote": "Second occurrence of כָּל in the verse — bound to הָאֻמִּים. The repetition of כָּל is emphatic: all nations and all peoples — no exceptions.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "הָאֻמִּים",
+          "transliteration": "ha-u-MIM",
+          "meaning": "the peoples",
+          "syllables": [
+            { "text": "ha", "stressed": false },
+            { "text": "u", "stressed": false },
+            { "text": "MIM", "stressed": true }
+          ],
+          "root": "א-מ-מ",
+          "rootMeaning": "people, community, nation",
+          "rootFamily": [
+            {
+              "hebrew": "אֻמָּה",
+              "transliteration": "um-MAH",
+              "meaning": "nation, community"
+            },
+            {
+              "hebrew": "לְאֹם",
+              "transliteration": "le-OM",
+              "meaning": "people (poetic)"
+            }
+          ],
+          "grammarNote": "הָ is the definite article (the) — before the letter א it becomes הָ instead of הַ. אֻמִּים is masculine plural of אֻמָּה (people, community). So הָאֻמִּים means the peoples. The article marks this as a definite, specific group — all the peoples.",
+          "conceptTag": "definite-article",
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "The verse uses two different words for human communities — גּוֹיִם and אֻמִּים — to cover the full spectrum of human groupings. Together they mean: leave no one out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "hebrew": "כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶאֱמֶת־יְהוָה לְעוֹלָם הַלְלוּיָהּ",
+      "english": "For his steadfast love is mighty over us, and the faithfulness of the LORD endures forever — Hallelujah!",
+      "words": [
+        {
+          "hebrew": "כִּי",
+          "transliteration": "ki",
+          "meaning": "for, because",
+          "syllables": [{ "text": "KI", "stressed": true }],
+          "root": "כ-י",
+          "rootMeaning": "connective particle — for, because, that, indeed",
+          "rootFamily": [],
+          "grammarNote": "Introduces the reason for the praise commanded in verse 1. כִּי = for/because — it connects the command (praise!) to its motivation (for his love is mighty). See Grammar Lesson 3b.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "גָבַר",
+          "transliteration": "ga-VAR",
+          "meaning": "is mighty, prevails, is great",
+          "syllables": [
+            { "text": "ga", "stressed": false },
+            { "text": "VAR", "stressed": true }
+          ],
+          "root": "ג-ב-ר",
+          "rootMeaning": "to be strong, mighty, to prevail",
+          "rootFamily": [
+            {
+              "hebrew": "גִּבּוֹר",
+              "transliteration": "gib-BOR",
+              "meaning": "mighty one, hero, warrior"
+            },
+            {
+              "hebrew": "גְּבוּרָה",
+              "transliteration": "ge-vu-RAH",
+              "meaning": "strength, might, heroism"
+            },
+            {
+              "hebrew": "גֶּבֶר",
+              "transliteration": "GE-ver",
+              "meaning": "man, strong man"
+            }
+          ],
+          "grammarNote": "Qal perfect — a completed or established action. גָבַר means is mighty or has prevailed — the love is not merely present but overwhelming, dominant, triumphant. You will learn the Qal perfect in Stage 2.",
+          "conceptTag": "qal-perfect",
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "גָבַר implies not just strength but overpowering strength — the love does not merely exist over us but presses down upon us with weight and force. It is not a distant quality but an overwhelming presence."
+            }
+          ]
+        },
+        {
+          "hebrew": "עָלֵינוּ",
+          "transliteration": "a-LEI-nu",
+          "meaning": "over us, upon us",
+          "syllables": [
+            { "text": "a", "stressed": false },
+            { "text": "LEI", "stressed": true },
+            { "text": "nu", "stressed": false }
+          ],
+          "root": "ע-ל",
+          "rootMeaning": "upon, over, above",
+          "rootFamily": [
+            {
+              "hebrew": "עַל",
+              "transliteration": "al",
+              "meaning": "on, upon, over"
+            },
+            {
+              "hebrew": "עָלַי",
+              "transliteration": "a-LAI",
+              "meaning": "over me, upon me"
+            },
+            {
+              "hebrew": "עָלֶיךָ",
+              "transliteration": "a-LE-kha",
+              "meaning": "over you, upon you"
+            }
+          ],
+          "grammarNote": "The preposition עַל (over/upon) with the suffix נוּ (us) attached directly — עָלֵינוּ means over us. Hebrew attaches pronouns directly to prepositions. You will learn these preposition-suffix combinations in Stage 3.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "חַסְדּוֹ",
+          "transliteration": "khas-DO",
+          "meaning": "his steadfast love",
+          "syllables": [
+            { "text": "khas", "stressed": false },
+            { "text": "DO", "stressed": true }
+          ],
+          "root": "ח-ס-ד",
+          "rootMeaning": "steadfast love, covenant loyalty, lovingkindness",
+          "rootFamily": [
+            {
+              "hebrew": "חֶסֶד",
+              "transliteration": "KHE-sed",
+              "meaning": "steadfast love (base form)"
+            },
+            {
+              "hebrew": "חָסִיד",
+              "transliteration": "kha-SID",
+              "meaning": "one who embodies חֶסֶד — a faithful, devoted person"
+            }
+          ],
+          "grammarNote": "חֶסֶד (steadfast love) with the masculine singular possessive suffix וֹ meaning his — so חַסְדּוֹ means his steadfast love. The vowel under the ח shifts from e to a when the suffix is added. This is the grammatical heart of the verse — the love belongs to him and presses down on us.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "חַסְדּוֹ — his steadfast love — is the subject of the verb גָבַר (is mighty). The love itself is the actor. It is not that God occasionally shows love — his love is the overwhelming force under which we live."
+            }
+          ]
+        },
+        {
+          "hebrew": "וֶאֱמֶת",
+          "transliteration": "ve-e-MET",
+          "meaning": "and the faithfulness",
+          "syllables": [
+            { "text": "ve", "stressed": false },
+            { "text": "e", "stressed": false },
+            { "text": "MET", "stressed": true }
+          ],
+          "root": "א-מ-נ",
+          "rootMeaning": "firm, reliable, established — the root of אמן (Amen)",
+          "rootFamily": [
+            {
+              "hebrew": "אֱמֶת",
+              "transliteration": "e-MET",
+              "meaning": "truth, faithfulness (base form)"
+            },
+            {
+              "hebrew": "אֱמוּנָה",
+              "transliteration": "e-mu-NAH",
+              "meaning": "faithfulness, reliability"
+            },
+            {
+              "hebrew": "אָמֵן",
+              "transliteration": "a-MEN",
+              "meaning": "truly, so be it — from the same root"
+            }
+          ],
+          "grammarNote": "וְ (and) + אֱמֶת (faithfulness). The prefix וְ changes to וֶ before the guttural letter א. The pairing חֶסֶד וֶאֱמֶת — steadfast love and faithfulness — is one of the most repeated phrase-pairs in the entire Psalter. Where חֶסֶד is the warmth of God's commitment, אֱמֶת is its reliability.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "חֶסֶד and אֱמֶת always appear together in the Psalms because neither is complete without the other. Love without faithfulness is warmth without structure. Faithfulness without love is structure without warmth. Together they describe a God who is both."
+            }
+          ]
+        },
+        {
+          "hebrew": "יְהוָה",
+          "transliteration": "Adonai",
+          "meaning": "the LORD",
+          "syllables": [
+            { "text": "a", "stressed": false },
+            { "text": "do", "stressed": false },
+            { "text": "NAI", "stressed": true }
+          ],
+          "root": "ה-ו-ה",
+          "rootMeaning": "to be — the self-existent one",
+          "rootFamily": [
+            {
+              "hebrew": "יָהּ",
+              "transliteration": "YAH",
+              "meaning": "short form of the divine name"
+            }
+          ],
+          "grammarNote": "Second occurrence of the divine name in the Psalm. In the construct וֶאֱמֶת יְהוָה — the faithfulness of the LORD — יְהוָה follows אֱמֶת in a construct relationship. The faithfulness belongs to him. You will learn the construct chain in Stage 3.",
+          "conceptTag": "construct-chain",
+          "commentary": []
+        },
+        {
+          "hebrew": "לְעוֹלָם",
+          "transliteration": "le-o-LAM",
+          "meaning": "forever, for eternity",
+          "syllables": [
+            { "text": "le", "stressed": false },
+            { "text": "o", "stressed": false },
+            { "text": "LAM", "stressed": true }
+          ],
+          "root": "ע-ו-ל",
+          "rootMeaning": "eternity, age, world — that which is hidden in time, stretching beyond sight",
+          "rootFamily": [
+            {
+              "hebrew": "עוֹלָם",
+              "transliteration": "o-LAM",
+              "meaning": "eternity, age, world (base form)"
+            },
+            {
+              "hebrew": "לְעוֹלָם וָעֶד",
+              "transliteration": "le-o-LAM va-ED",
+              "meaning": "forever and ever"
+            }
+          ],
+          "grammarNote": "לְ (to/for) + עוֹלָם (eternity) = forever. The prefix לְ absorbed as taught in Grammar Lesson 2. לְעוֹלָם is one of the most frequently occurring phrases in the Psalter — Psalm 136 repeats it 26 times. It closes Psalm 117 with finality: the faithfulness endures, without end.",
+          "conceptTag": "attached-preposition",
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "לְעוֹלָם does not merely mean a long time — it means beyond the horizon of time itself. What began before us continues after us. The faithfulness of the LORD is not contingent on any age or generation."
+            }
+          ]
+        },
+        {
+          "hebrew": "הַלְלוּיָהּ",
+          "transliteration": "hal-le-lu-YAH",
+          "meaning": "Praise the LORD!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "lu", "stressed": false },
+            { "text": "YAH", "stressed": true }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [
+            {
+              "hebrew": "הַלְלוּ",
+              "transliteration": "hal-LU",
+              "meaning": "praise! (command to a group)"
+            },
+            {
+              "hebrew": "יָהּ",
+              "transliteration": "YAH",
+              "meaning": "short form of the divine name יְהוָה"
+            }
+          ],
+          "grammarNote": "הַלְלוּ (praise! — plural command) + יָהּ (a short form of יְהוָה). The Psalm opens with הַלְלוּ and closes with הַלְלוּיָהּ — the same root, the same command, now fused with the name itself. The Psalm is a circle: it begins in praise and ends in praise.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "הַלְלוּיָהּ closes the Psalm the way a period closes a sentence — but it is not passive punctuation. It is an eruption. After two verses of theology — his love is mighty, his faithfulness endures forever — the only response is to burst out: Praise the LORD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

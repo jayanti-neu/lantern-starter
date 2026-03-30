@@ -1,0 +1,149 @@
+{
+  "id": "vocab-stage1-small-words-b",
+  "type": "vocab",
+  "title": "Small Words — Part 2",
+  "description": "Three small words that each do more than one job. Learning their primary meaning first — then seeing their secondary uses in real Psalm verses — is the only honest way to teach them.",
+  "stage": 1,
+  "targetPsalm": 100,
+  "order": 4,
+  "published": true,
+
+  "words": [
+    {
+      "hebrew": "כִּי",
+      "transliteration": "ki",
+      "meaning": "for, because",
+      "note": "כִּי most commonly means for or because — it introduces a reason or an explanation. In Psalm 117 you already saw it: כִּי גָבַר עָלֵינוּ חַסְדּוֹ — for his steadfast love is mighty over us. The whole second verse is the reason the nations should praise — and כִּי is the hinge that connects the command to the reason. In Psalm 100 you will see כִּי three more times, each one opening a clause that explains why God deserves worship. This is its most important job and the meaning to anchor first. It can also introduce a statement (that) or add emphasis (indeed, truly) — but those uses will make sense when you encounter them in context. For now: כִּי = for, because.",
+      "syllables": [{ "text": "KI", "stressed": true }]
+    },
+    {
+      "hebrew": "מִ / מִן",
+      "transliteration": "mi / min",
+      "meaning": "from, out of",
+      "note": "מִן means from or out of and usually attaches as the prefix מִ directly to the next word. Its primary meaning is straightforward — direction away from something, origin, or source. But it has a surprising second job: comparison. In Hebrew, more than is expressed with מִן — there is no separate word for than. טוֹב חֶסֶד מֵחַיִּים means your steadfast love is better than life (Psalm 63) — literally good from life, with מִן doing the work of than. This double duty is worth knowing early because you will encounter both uses constantly. The full form מִן appears when the word stands alone. Psalm 130, which you will read in Stage 3, opens with מִמַּעֲמַקִּים — out of the depths — one of the most powerful openings in all of poetry, built entirely on this small prefix.",
+      "syllables": [{ "text": "mi", "stressed": false }]
+    },
+    {
+      "hebrew": "עַל",
+      "transliteration": "al",
+      "meaning": "on, upon, over",
+      "note": "עַל indicates position above something or authority over something. Its primary meaning is physical — on the table, upon the mountains, over the waters. But it extends naturally to authority (the king reigns over his people) and emotional weight (sorrow came upon me). In Psalm 117 you saw it with a suffix attached: כִּי גָבַר עָלֵינוּ — for it is mighty over us. The suffix נוּ means us, so עָלֵינוּ is one word meaning over us. עַל can also introduce what something is about or concerning — many Psalm superscriptions use it this way: a song עַל (about, concerning) a particular event. When you see עַל, ask first whether it is describing position or authority, then whether it might be introducing a topic.",
+      "syllables": [{ "text": "AL", "stressed": true }]
+    }
+  ],
+
+  "quiz": [
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "כִּי",
+      "question": "What is the primary meaning of כִּי?",
+      "options": ["and, also", "not, no", "for, because", "from, out of"],
+      "correct": 2
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 117,
+      "verseNumber": 2,
+      "hebrew": "כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶאֱמֶת־יְהוָה לְעוֹלָם הַלְלוּיָהּ",
+      "english": "For his steadfast love is mighty over us, and the faithfulness of the LORD endures forever — Hallelujah!",
+      "highlightWord": "כִּי",
+      "question": "כִּי opens the verse. What is it doing here?",
+      "options": [
+        "Saying not — negating what follows",
+        "Saying and — continuing from verse 1",
+        "Saying for — giving the reason to praise",
+        "Saying that — introducing a reported statement"
+      ],
+      "correct": 2,
+      "explanation": "כִּי here means for — it introduces the reason the nations should praise. Verse 1 commands: praise the LORD. Verse 2 explains why: for his steadfast love is mighty over us. כִּי is the hinge. This is its primary and most common job. Anchor this meaning first."
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 100,
+      "verseNumber": 5,
+      "hebrew": "כִּי טוֹב יְהוָה לְעֹלָם חַסְדּוֹ וְעַד דֹּר וָדֹר אֱמוּנָתוֹ",
+      "english": "For the LORD is good — his steadfast love endures forever, his faithfulness to all generations",
+      "highlightWord": "כִּי",
+      "question": "כִּי opens the final verse of Psalm 100. Same word, same job. What is it doing?",
+      "options": [
+        "Saying not — negating the LORD is good",
+        "Saying for — giving the reason to enter his gates with praise",
+        "Saying and — connecting to the previous verse",
+        "Saying indeed — adding emotional emphasis only"
+      ],
+      "correct": 1,
+      "explanation": "כִּי again means for — this is Psalm 100's climax. The whole Psalm has been building commands: enter, come, know. Now כִּי introduces the reason for all of it: for the LORD is good, his steadfast love endures forever. כִּי as for/because is the meaning to hold onto."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "מִן",
+      "question": "What is the primary meaning of מִן?",
+      "options": ["to, toward", "in, inside", "from, out of", "on, upon"],
+      "correct": 2
+    },
+    {
+      "type": "vocab-special",
+      "question": "Hebrew uses מִן to express comparison — more than. How does Psalm 63 say your steadfast love is better than life?",
+      "context": "טוֹב means good or better. חֶסֶד means steadfast love. חַיִּים means life. מִן changes to מֵ before certain consonants.",
+      "options": [
+        "טוֹב חֶסֶד לְחַיִּים — good steadfast love for life",
+        "טוֹב חֶסֶד וְחַיִּים — good steadfast love and life",
+        "טוֹב חֶסֶד בְּחַיִּים — good steadfast love in life",
+        "טוֹב חֶסֶד מֵחַיִּים — good steadfast love from life"
+      ],
+      "correct": 3,
+      "explanation": "מֵחַיִּים means from life — but in Hebrew that is how you say better than life. מִן does double duty: from and more than. There is no separate word for than. טוֹב חֶסֶד מֵחַיִּים — your steadfast love is better than life. This is one of the boldest statements in the Psalter, and it is built on a prefix you now know. The distractors all use prefixes you have learned: לְ (for), וְ (and), בְּ (in) — none of them express comparison."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "עַל",
+      "question": "What is the primary meaning of עַל?",
+      "options": [
+        "in, inside of",
+        "from, away from",
+        "on, upon, over",
+        "to, toward"
+      ],
+      "correct": 2
+    },
+    {
+      "type": "vocab-pattern",
+      "rootForm": "עַל",
+      "derivedForm": "עָלֵינוּ",
+      "question": "You learned עַל meaning on, upon, over. In Psalm 117 you saw עָלֵינוּ. What did the נוּ ending add?",
+      "options": [
+        "It made the word plural — many upons",
+        "It added the meaning his — his over",
+        "It added the meaning us — over us",
+        "It turned the preposition into a verb — he went over"
+      ],
+      "correct": 2,
+      "explanation": "The נוּ ending means us — so עָלֵינוּ means over us or upon us. Hebrew attaches pronouns directly to prepositions rather than using separate words. You will see this with all the prepositions you have learned: עָלַי (over me), עָלֶיךָ (over you), עָלָיו (over him). The preposition stays, the ending changes. You will learn this pattern fully in Stage 3."
+    },
+    {
+      "type": "vocab-special",
+      "question": "מִמַּעֲמַקִּים opens Psalm 130 — one of the most powerful lines in the Psalter. מַעֲמַקִּים means depths. What does מִמַּעֲמַקִּים mean?",
+      "context": "You know מִן means from or out of. It doubles its מ before certain consonants.",
+      "options": [
+        "in the depths",
+        "to the depths",
+        "out of the depths",
+        "upon the depths"
+      ],
+      "correct": 2,
+      "explanation": "מִמַּעֲמַקִּים means out of the depths — מִן (from/out of) + מַעֲמַקִּים (depths). The מ doubles because מִן loses its נ and absorbs into the next word. Psalm 130 opens with this single word — out of the depths I cry to you, LORD. You will read that Psalm in Stage 3. Now you already understand its very first word."
+    },
+    {
+      "type": "vocab-freetext",
+      "direction": "hebrew-to-english",
+      "hebrew": "כִּי",
+      "question": "Type the primary meaning of כִּי — the meaning you will see most often in the Psalms.",
+      "acceptedAnswers": ["for", "because", "for, because", "because, for"],
+      "hint": "It introduces a reason or explanation for what came before.",
+      "explanation": "כִּי primarily means for or because. It introduces reasons, explanations, and motivations. In the Psalms it almost always follows a command or a statement and gives the theological ground for it — praise the LORD, for... enter his gates, for... I will not fear, for... Anchor this meaning first. The other uses will emerge naturally as you read."
+    }
+  ]
+}

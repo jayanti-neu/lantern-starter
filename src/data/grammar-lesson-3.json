@@ -1,0 +1,200 @@
+{
+  "id": "grammar-stage1-et",
+  "type": "grammar",
+  "title": "The Invisible Signal Word",
+  "description": "אֶת appears constantly in Hebrew but vanishes in translation. It has one job: to point at the direct object. Learning to recognize it — and to know when it is not used — is one of the most useful reading habits you can build.",
+  "stage": 1,
+  "targetPsalm": 117,
+  "order": 9,
+  "published": true,
+
+  "concept": {
+    "plainEnglishName": "The direct object marker",
+    "technicalName": "Direct object marker (אֶת)",
+    "conceptTag": "direct-object-marker",
+    "explanation": "Anchor rule: אֶת is Hebrew's way of saying this word is what the verb is acting on. It points at the direct object. It has no English translation — it is invisible in every English Bible — but it is doing real grammatical work.\n\nIn English, word order tells you who is doing what to whom. The dog bites the man means something different from the man bites the dog. Hebrew word order is more flexible, so Hebrew needs another way to mark the direct object unambiguously. That is אֶת.\n\nהַלְלוּ אֶת יְהוָה — Praise the LORD.\nVerb (praise) + אֶת (this is the object) + יְהוָה (the LORD).\nאֶת points directly at יְהוָה. Do not try to translate it. Just follow the arrow.\n\nWhen is אֶת used? Only before definite direct objects. In Hebrew a noun is definite when it has the definite article הַ attached, or when it is a proper name (יְהוָה, דָּוִד), or when it has a possessive suffix (וֹ, יִ, ךָ). Before indefinite nouns — a king, a nation, a voice — אֶת is not used.\n\nThree cases where אֶת does NOT appear, even when there is a direct object:\n\n1. When the object is indefinite: serve a king — no אֶת. Serve the king — אֶת appears.\n\n2. When the object has a possessive suffix already attached: בָּרְכוּ שְׁמוֹ (bless his name) — שְׁמוֹ already has וֹ (his) making it definite. אֶת is not needed.\n\n3. When the object is built into the verb as a suffix: שַׁבְּחוּהוּ (acclaim him) — the object him is the suffix הוּ inside the verb. No separate אֶת needed.\n\nOne more thing: אֶת (direct object marker, vowel segol — two dots under the aleph) looks almost identical to אֵת (the preposition meaning with, vowel tsere — two dots beside the aleph). In pointed text the vowels distinguish them clearly. In practice, if a verb is present and a definite noun follows, assume direct object marker first.",
+    "reinforcedIn": [
+      100, 150, 23, 131, 1, 121, 130, 27, 22, 51, 46, 103, 104, 139, 18, 68, 119
+    ]
+  },
+
+  "examples": [
+    {
+      "psalmNumber": 117,
+      "verseNumber": 1,
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "english": "Praise the LORD, all nations — acclaim him, all peoples",
+      "highlightWord": "אֶת",
+      "unknownWords": [],
+      "teachingNote": "הַלְלוּ אֶת יְהוָה — Praise (verb) + אֶת (object marker) + יְהוָה (the LORD). אֶת points at יְהוָה as the one being praised. In the second half — שַׁבְּחוּהוּ (acclaim him) — no אֶת appears because the object him is already inside the verb as the suffix הוּ. When the object is built into the verb, אֶת is not needed."
+    },
+    {
+      "psalmNumber": 100,
+      "verseNumber": 3,
+      "hebrew": "דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים הוּא עָשָׂנוּ וְלוֹ אֲנַחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ",
+      "english": "Know that the LORD — he is God. It is he who made us, and we are his — his people and the sheep of his pasture",
+      "highlightWord": "דְּעוּ",
+      "unknownWords": [
+        {
+          "hebrew": "דְּעוּ",
+          "transliteration": "de-U",
+          "meaning": "know! (a command to a group)"
+        },
+        {
+          "hebrew": "הוּא",
+          "transliteration": "hu",
+          "meaning": "he, it"
+        },
+        {
+          "hebrew": "עָשָׂנוּ",
+          "transliteration": "a-SA-nu",
+          "meaning": "he made us"
+        },
+        {
+          "hebrew": "מַרְעִיתוֹ",
+          "transliteration": "mar-ee-TO",
+          "meaning": "his pasture"
+        }
+      ],
+      "teachingNote": "דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים — Know that the LORD is God. No אֶת here — because the object of know is an entire clause (that the LORD is God), not a single definite noun. אֶת marks individual definite nouns. It does not introduce clauses — that is כִּי's job. Two different signal words, two different jobs."
+    },
+    {
+      "psalmNumber": 100,
+      "verseNumber": 4,
+      "hebrew": "בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ לוֹ בָּרְכוּ שְׁמוֹ",
+      "english": "Enter his gates with thanksgiving and his courts with praise — give thanks to him, bless his name",
+      "highlightWord": "שְׁמוֹ",
+      "unknownWords": [
+        {
+          "hebrew": "בֹּאוּ",
+          "transliteration": "bo-U",
+          "meaning": "come! enter! (a command)"
+        },
+        {
+          "hebrew": "הוֹדוּ",
+          "transliteration": "ho-DU",
+          "meaning": "give thanks! (a command)"
+        },
+        {
+          "hebrew": "בָּרְכוּ",
+          "transliteration": "bar-KHU",
+          "meaning": "bless! (a command)"
+        }
+      ],
+      "teachingNote": "בָּרְכוּ שְׁמוֹ — bless his name. שְׁמוֹ = שֵׁם (name) + וֹ (his). No אֶת — because the possessive suffix וֹ already makes the noun definite. The suffix does the definiteness work. אֶת is not needed on top of it. This is the same reason עַמּוֹ (his people) in verse 3 had no אֶת."
+    }
+  ],
+
+  "quiz": [
+    {
+      "type": "grammar-identify",
+      "hebrew": "הַלְלוּ אֶת־יְהוָה",
+      "question": "What is the single job of אֶת in this phrase?",
+      "options": [
+        "It means and — connecting praise to what follows",
+        "It means with — praise with the LORD",
+        "It points at יְהוָה as the direct object — the one being praised",
+        "It means to — directing praise toward the LORD"
+      ],
+      "correct": 2,
+      "explanation": "אֶת has one job: it points at the direct object. It signals: this word is what the verb is acting on. הַלְלוּ (praise) + אֶת (object pointer) + יְהוָה (the one being praised). אֶת has no English translation — it is invisible in Praise the LORD. But it is doing real work."
+    },
+    {
+      "type": "grammar-context",
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "highlightWord": "אֶת",
+      "question": "אֶת appears in the first half but not the second. The second half says שַׁבְּחוּהוּ — acclaim him. Why is אֶת not needed there?",
+      "options": [
+        "Because the second half is not a command",
+        "Because him is built into the verb as a suffix — the object is already inside the word",
+        "Because יְהוָה is indefinite in the second half",
+        "Because אֶת is only used once per verse"
+      ],
+      "correct": 1,
+      "explanation": "שַׁבְּחוּהוּ means acclaim him — the suffix הוּ means him and is already part of the verb. When the object is built into the verb as a suffix, אֶת is not used. אֶת only appears when the direct object is a separate word standing outside the verb."
+    },
+    {
+      "type": "grammar-spot",
+      "question": "Which sentence correctly uses אֶת before a definite direct object?",
+      "hint": "אֶת appears before definite nouns — proper names, nouns with הַ, or nouns with possessive suffixes.",
+      "options": [
+        {
+          "hebrew": "הַלְלוּ אֶת מֶלֶךְ",
+          "transliteration": "hallelu et melekh",
+          "meaning": "praise אֶת king — object is indefinite, אֶת should not be here"
+        },
+        {
+          "hebrew": "הַלְלוּ הַמֶּלֶךְ",
+          "transliteration": "hallelu ha-melekh",
+          "meaning": "praise the king — definite object, אֶת missing"
+        },
+        {
+          "hebrew": "הַלְלוּ אֶת הַמֶּלֶךְ",
+          "transliteration": "hallelu et ha-melekh",
+          "meaning": "praise the king — definite object with אֶת correctly placed"
+        },
+        {
+          "hebrew": "אֶת הַלְלוּ הַמֶּלֶךְ",
+          "transliteration": "et hallelu ha-melekh",
+          "meaning": "אֶת praise the king — אֶת in wrong position"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "type": "grammar-identify",
+      "hebrew": "בָּרְכוּ שְׁמוֹ",
+      "question": "שְׁמוֹ means his name. There is no אֶת before it. Why not?",
+      "options": [
+        "Because bless does not take a direct object",
+        "Because שְׁמוֹ is indefinite",
+        "Because the possessive suffix וֹ already makes the noun definite — אֶת is not needed on top",
+        "Because אֶת is only used with יְהוָה"
+      ],
+      "correct": 2,
+      "explanation": "שְׁמוֹ has the suffix וֹ (his) attached — his name is already definite. When a possessive suffix makes a noun definite, אֶת is not also used. The suffix does the definiteness work on its own. You have now seen all three cases where אֶת does not appear: object inside the verb, object introduced by כִּי, object already definite through a suffix."
+    },
+    {
+      "type": "grammar-complete",
+      "root": "א-ת",
+      "rootMeaning": "direct object marker",
+      "question": "The verb is עִבְדוּ (serve! — command to a group). The object is יְהוָה. Where does אֶת go?",
+      "description": "אֶת comes immediately before the definite noun it is marking",
+      "options": [
+        "יְהוָה עִבְדוּ אֶת",
+        "עִבְדוּ יְהוָה אֶת",
+        "אֶת עִבְדוּ יְהוָה",
+        "עִבְדוּ אֶת יְהוָה"
+      ],
+      "correct": 3,
+      "explanation": "עִבְדוּ אֶת יְהוָה — serve the LORD. Verb + אֶת + object. אֶת comes immediately before the definite noun it marks. You already know this sentence — it is the opening of Psalm 100: עִבְדוּ אֶת יְהוָה בְּשִׂמְחָה — serve the LORD with joy."
+    },
+    {
+      "type": "grammar-context",
+      "hebrew": "דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים הוּא עָשָׂנוּ וְלוֹ אֲנַחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ",
+      "highlightWord": "דְּעוּ",
+      "question": "דְּעוּ means know! The object is the whole clause that follows — that the LORD is God. Why is אֶת not used?",
+      "options": [
+        "Because דְּעוּ never takes a direct object",
+        "Because אֶת is only used before יְהוָה",
+        "Because אֶת marks individual definite nouns — not entire clauses. כִּי introduces the clause instead",
+        "Because the clause is indefinite"
+      ],
+      "correct": 2,
+      "explanation": "אֶת marks individual definite nouns. When the object is an entire clause, כִּי introduces it instead — know that the LORD is God. Two different signal words, two different jobs: אֶת points at a noun, כִּי introduces a clause. You have now seen both patterns in Psalm 100."
+    },
+    {
+      "type": "grammar-identify",
+      "hebrew": "אֶת vs אֵת",
+      "question": "אֶת (segol vowel) and אֵת (tsere vowel) look almost identical. What is the difference?",
+      "options": [
+        "אֶת means and, אֵת means with",
+        "אֶת is the direct object marker (no translation), אֵת means with",
+        "אֶת means the, אֵת is the direct object marker",
+        "They are the same word — context decides everything"
+      ],
+      "correct": 1,
+      "explanation": "אֶת (two dots under the aleph — segol) is the direct object marker — untranslated. אֵת (two dots beside the aleph — tsere) means with. In pointed text the difference is visible. In practice: if a verb is present and a definite noun follows, assume direct object marker. If no verb is nearby and the meaning with makes sense, assume the preposition."
+    }
+  ]
+}

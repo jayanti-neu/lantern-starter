@@ -1,0 +1,903 @@
+{
+  "id": "psalm-150",
+  "type": "psalm",
+  "psalmNumber": 150,
+  "title": "The Final Hallelujah",
+  "stage": 1,
+  "order": 12,
+  "published": true,
+  "description": "The last Psalm in the entire Bible. Six verses, one word repeated thirteen times: הַלְלוּ — praise. Everything the Psalter has been building toward ends here, with every instrument playing and every living thing joining the chorus.",
+  "note": "Psalm 150 is structured as three questions answered in sequence: where to praise (verse 1), why to praise (verse 2), how to praise (verses 3–5), and who should praise (verse 6). The answer to the last question is the widest possible: everything that breathes. The Psalter begins in Psalm 1 with one man meditating alone. It ends here with the whole creation making noise.",
+
+  "verses": [
+    {
+      "verseNumber": 1,
+      "hebrew": "הַלְלוּיָהּ הַלְלוּ אֵל בְּקָדְשׁוֹ הַלְלוּהוּ בִּרְקִיעַ עֻזּוֹ",
+      "english": "Hallelujah! Praise God in his sanctuary — praise him in his mighty expanse",
+      "words": [
+        {
+          "hebrew": "הַלְלוּיָהּ",
+          "transliteration": "hal-le-lu-YAH",
+          "meaning": "Praise the LORD!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "lu", "stressed": false },
+            { "text": "YAH", "stressed": true }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [
+            {
+              "hebrew": "הַלְלוּ",
+              "transliteration": "hal-LU",
+              "meaning": "praise! (command to a group)"
+            },
+            {
+              "hebrew": "תְּהִלָּה",
+              "transliteration": "te-hil-LAH",
+              "meaning": "praise, song of praise"
+            }
+          ],
+          "grammarNote": "הַלְלוּ (praise!) + יָהּ (short form of יְהוָה). You learned this compound in Vocab Lesson 2. The entire Psalm is an expansion of this single word.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "The Psalm opens and closes with הַלְלוּיָהּ — the whole structure is a frame. Everything between the two is the answer to what praise looks like when it is total."
+            }
+          ]
+        },
+        {
+          "hebrew": "הַלְלוּ",
+          "transliteration": "hal-LU",
+          "meaning": "praise! (command to a group)",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "LU", "stressed": true }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [
+            {
+              "hebrew": "תְּהִלָּה",
+              "transliteration": "te-hil-LAH",
+              "meaning": "praise, song of praise"
+            },
+            {
+              "hebrew": "הַלְלוּיָהּ",
+              "transliteration": "hal-le-lu-YAH",
+              "meaning": "praise the LORD"
+            }
+          ],
+          "grammarNote": "The command form you learned in Vocab Lesson 2. It will appear twelve more times in this Psalm — the repetition itself is the meaning.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "אֵל",
+          "transliteration": "EL",
+          "meaning": "God, the Mighty One",
+          "syllables": [{ "text": "EL", "stressed": true }],
+          "root": "א-ל",
+          "rootMeaning": "strength, power, deity",
+          "rootFamily": [
+            {
+              "hebrew": "אֱלֹהִים",
+              "transliteration": "Elohim",
+              "meaning": "God (fuller form)"
+            },
+            {
+              "hebrew": "אֵלִים",
+              "transliteration": "e-LIM",
+              "meaning": "gods, mighty ones"
+            }
+          ],
+          "grammarNote": "The short, ancient form of God's name — אֵל appears often in poetry and in personal names (יִשְׂרָאֵל, דָּנִיֵּאל, מִיכָאֵל). The fuller form אֱלֹהִים is built from this root.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בְּקָדְשׁוֹ",
+          "transliteration": "be-kod-SHO",
+          "meaning": "in his sanctuary, in his holiness",
+          "syllables": [
+            { "text": "be", "stressed": false },
+            { "text": "kod", "stressed": false },
+            { "text": "SHO", "stressed": true }
+          ],
+          "root": "ק-ד-ש",
+          "rootMeaning": "holy, set apart, consecrated",
+          "rootFamily": [
+            {
+              "hebrew": "קֹדֶשׁ",
+              "transliteration": "KO-desh",
+              "meaning": "holiness, sanctuary (base form)"
+            },
+            {
+              "hebrew": "קָדוֹשׁ",
+              "transliteration": "ka-DOSH",
+              "meaning": "holy"
+            },
+            {
+              "hebrew": "מִקְדָּשׁ",
+              "transliteration": "mik-DASH",
+              "meaning": "sanctuary, temple"
+            }
+          ],
+          "grammarNote": "בְּ (in) + קֹדֶשׁ (sanctuary/holiness) + וֹ (his) — in his sanctuary. The word can mean either the physical Temple or holiness as a quality. Both readings are intentional.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": []
+        },
+        {
+          "hebrew": "הַלְלוּהוּ",
+          "transliteration": "hal-le-LU-hu",
+          "meaning": "praise him! (command to a group)",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "LU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [
+            {
+              "hebrew": "הַלְלוּ",
+              "transliteration": "hal-LU",
+              "meaning": "praise! (without object suffix)"
+            }
+          ],
+          "grammarNote": "הַלְלוּ (praise!) + הוּ (him) built in as a suffix — praise him. The object is inside the verb. No separate אֶת needed. This form appears six times across verses 1–5, once per location or instrument.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בִּרְקִיעַ",
+          "transliteration": "bir-KI-a",
+          "meaning": "in the expanse, in the firmament",
+          "syllables": [
+            { "text": "bir", "stressed": false },
+            { "text": "KI", "stressed": true },
+            { "text": "a", "stressed": false }
+          ],
+          "root": "ר-ק-ע",
+          "rootMeaning": "to spread out, to hammer flat — the stretched-out sky",
+          "rootFamily": [
+            {
+              "hebrew": "רָקַע",
+              "transliteration": "ra-KA",
+              "meaning": "he spread out, he stamped flat"
+            }
+          ],
+          "grammarNote": "בְּ (in) + רָקִיעַ (expanse/firmament). The רָקִיעַ is the stretched-out sky of Genesis 1 — the dome of heaven. Praise is called for both in the sanctuary below and the heavens above.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "עֻזּוֹ",
+          "transliteration": "uz-ZO",
+          "meaning": "his might, his strength",
+          "syllables": [
+            { "text": "uz", "stressed": false },
+            { "text": "ZO", "stressed": true }
+          ],
+          "root": "ע-ז-ז",
+          "rootMeaning": "strength, power, might",
+          "rootFamily": [
+            {
+              "hebrew": "עֹז",
+              "transliteration": "OZ",
+              "meaning": "strength, might (base form)"
+            },
+            {
+              "hebrew": "עַזּוּז",
+              "transliteration": "az-UZ",
+              "meaning": "mighty, powerful"
+            }
+          ],
+          "grammarNote": "עֹז (strength) + וֹ (his) — his might. The expanse of his strength — the sky itself is the display of his power.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "בְּקָדְשׁוֹ and בִּרְקִיעַ עֻזּוֹ are two locations: the earthly sanctuary and the heavenly expanse. Praise fills both — there is no space, above or below, where it does not belong."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "hebrew": "הַלְלוּהוּ בִגְבוּרֹתָיו הַלְלוּהוּ כְּרֹב גֻּדְלוֹ",
+      "english": "Praise him for his mighty deeds — praise him for his abundant greatness",
+      "words": [
+        {
+          "hebrew": "הַלְלוּהוּ",
+          "transliteration": "hal-le-LU-hu",
+          "meaning": "praise him!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "LU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [],
+          "grammarNote": "Second occurrence — praise him for his deeds. Verse 1 said where to praise. Verse 2 says why.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בִגְבוּרֹתָיו",
+          "transliteration": "big-vu-ro-TAV",
+          "meaning": "for his mighty deeds, for his acts of power",
+          "syllables": [
+            { "text": "big", "stressed": false },
+            { "text": "vu", "stressed": false },
+            { "text": "ro", "stressed": false },
+            { "text": "TAV", "stressed": true }
+          ],
+          "root": "ג-ב-ר",
+          "rootMeaning": "to be strong, mighty, to prevail",
+          "rootFamily": [
+            {
+              "hebrew": "גִּבּוֹר",
+              "transliteration": "gib-BOR",
+              "meaning": "mighty one, warrior"
+            },
+            {
+              "hebrew": "גְּבוּרָה",
+              "transliteration": "ge-vu-RAH",
+              "meaning": "strength, might (singular)"
+            },
+            {
+              "hebrew": "גָּבַר",
+              "transliteration": "ga-VAR",
+              "meaning": "he prevailed — from Psalm 117:2"
+            }
+          ],
+          "grammarNote": "בְּ (for/because of) + גְּבוּרוֹת (mighty deeds, feminine plural) + יו (his). The same root as גָּבַר from Psalm 117 — his love prevailed. Here his deeds are mighty. One root, two Psalms, the same quality.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": []
+        },
+        {
+          "hebrew": "הַלְלוּהוּ",
+          "transliteration": "hal-le-LU-hu",
+          "meaning": "praise him!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "LU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [],
+          "grammarNote": "Third occurrence — the repetition is the structure. Each הַלְלוּהוּ introduces a new reason or a new instrument.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "כְּרֹב",
+          "transliteration": "ke-ROV",
+          "meaning": "according to the abundance of, as great as",
+          "syllables": [
+            { "text": "ke", "stressed": false },
+            { "text": "ROV", "stressed": true }
+          ],
+          "root": "ר-ב-ב",
+          "rootMeaning": "to be many, to be great, to be abundant",
+          "rootFamily": [
+            {
+              "hebrew": "רַב",
+              "transliteration": "RAV",
+              "meaning": "many, great, much"
+            },
+            {
+              "hebrew": "רֹב",
+              "transliteration": "ROV",
+              "meaning": "abundance, greatness (base form)"
+            }
+          ],
+          "grammarNote": "כְּ (like/as) + רֹב (abundance) — according to the abundance of. The praise should match the greatness. An impossible standard, beautifully set.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "גֻּדְלוֹ",
+          "transliteration": "gud-LO",
+          "meaning": "his greatness",
+          "syllables": [
+            { "text": "gud", "stressed": false },
+            { "text": "LO", "stressed": true }
+          ],
+          "root": "ג-ד-ל",
+          "rootMeaning": "to be great, to grow, to magnify",
+          "rootFamily": [
+            {
+              "hebrew": "גָּדוֹל",
+              "transliteration": "ga-DOL",
+              "meaning": "great, large"
+            },
+            {
+              "hebrew": "גְּדֻלָּה",
+              "transliteration": "ge-dul-LAH",
+              "meaning": "greatness"
+            },
+            {
+              "hebrew": "הִגְדִּיל",
+              "transliteration": "hig-DIL",
+              "meaning": "he magnified, he made great"
+            }
+          ],
+          "grammarNote": "גֹּדֶל (greatness) + וֹ (his) — his greatness. The verse says: let the praise be as large as what is being praised.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "Verse 2 gives the double reason for praise — his deeds and his nature. What he has done (בִגְבוּרֹתָיו) and who he is (כְּרֹב גֻּדְלוֹ). Both are grounds for worship."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "hebrew": "הַלְלוּהוּ בְּתֵקַע שׁוֹפָר הַלְלוּהוּ בְּנֵבֶל וְכִנּוֹר",
+      "english": "Praise him with the blast of the shofar — praise him with lute and lyre",
+      "words": [
+        {
+          "hebrew": "הַלְלוּהוּ",
+          "transliteration": "hal-le-LU-hu",
+          "meaning": "praise him!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "LU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [],
+          "grammarNote": "The Psalm shifts from where and why to how — the instruments begin here. Each הַלְלוּהוּ introduces one more sound joining the chorus.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בְּתֵקַע",
+          "transliteration": "be-TE-ka",
+          "meaning": "with the blast of, with the blowing of",
+          "syllables": [
+            { "text": "be", "stressed": false },
+            { "text": "TE", "stressed": true },
+            { "text": "ka", "stressed": false }
+          ],
+          "root": "ת-ק-ע",
+          "rootMeaning": "to drive in, to thrust, to blast — the sound of a horn driven into the air",
+          "rootFamily": [
+            {
+              "hebrew": "תָּקַע",
+              "transliteration": "ta-KA",
+              "meaning": "he blew, he thrust"
+            }
+          ],
+          "grammarNote": "בְּ (with) + תֵּקַע (a blast, a blowing). The noun describes the act of sounding the shofar — not just the instrument but its call going out.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "שׁוֹפָר",
+          "transliteration": "sho-FAR",
+          "meaning": "shofar, ram's horn",
+          "syllables": [
+            { "text": "sho", "stressed": false },
+            { "text": "FAR", "stressed": true }
+          ],
+          "root": "ש-פ-ר",
+          "rootMeaning": "to be bright, clear — the piercing clear sound",
+          "rootFamily": [
+            {
+              "hebrew": "שָׁפַר",
+              "transliteration": "sha-FAR",
+              "meaning": "it was pleasing, it was clear"
+            }
+          ],
+          "grammarNote": null,
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "The shofar is listed first among the instruments — it is the oldest and most sacred. Made from a ram's horn, its sound announced the new year, summoned the assembly, and was heard at Sinai. It opens the orchestra of praise."
+            }
+          ]
+        },
+        {
+          "hebrew": "הַלְלוּהוּ",
+          "transliteration": "hal-le-LU-hu",
+          "meaning": "praise him!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "LU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [],
+          "grammarNote": "Fifth occurrence — another instrument added to the sound.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בְּנֵבֶל",
+          "transliteration": "be-NE-vel",
+          "meaning": "with the lute, with the harp",
+          "syllables": [
+            { "text": "be", "stressed": false },
+            { "text": "NE", "stressed": true },
+            { "text": "vel", "stressed": false }
+          ],
+          "root": "נ-ב-ל",
+          "rootMeaning": "a large stringed instrument — possibly a harp or lute",
+          "rootFamily": [
+            {
+              "hebrew": "נֵבֶל",
+              "transliteration": "NE-vel",
+              "meaning": "harp, lute (base form)"
+            }
+          ],
+          "grammarNote": "בְּ (with) + נֵבֶל. A large stringed instrument associated with the Levitical musicians in the Temple. Its exact shape is debated — somewhere between a lute and a harp.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "וְכִנּוֹר",
+          "transliteration": "ve-kin-NOR",
+          "meaning": "and the lyre, and the harp",
+          "syllables": [
+            { "text": "ve", "stressed": false },
+            { "text": "kin", "stressed": false },
+            { "text": "NOR", "stressed": true }
+          ],
+          "root": "כ-נ-ר",
+          "rootMeaning": "a small stringed instrument — the lyre",
+          "rootFamily": [
+            {
+              "hebrew": "כִּנּוֹר",
+              "transliteration": "kin-NOR",
+              "meaning": "lyre (base form)"
+            }
+          ],
+          "grammarNote": "וְ (and) + כִּנּוֹר. The כִּנּוֹר is the instrument David played — smaller than the נֵבֶל, held in the hands. The two stringed instruments are paired here as they often are in the Psalms.",
+          "conceptTag": null,
+          "commentary": []
+        }
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "hebrew": "הַלְלוּהוּ בְּתֹף וּמָחוֹל הַלְלוּהוּ בְּמִנִּים וְעוּגָב",
+      "english": "Praise him with drum and dance — praise him with strings and pipe",
+      "words": [
+        {
+          "hebrew": "הַלְלוּהוּ",
+          "transliteration": "hal-le-LU-hu",
+          "meaning": "praise him!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "LU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [],
+          "grammarNote": "Sixth occurrence — the percussion joins.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בְּתֹף",
+          "transliteration": "be-TOF",
+          "meaning": "with the drum, with the tambourine",
+          "syllables": [
+            { "text": "be", "stressed": false },
+            { "text": "TOF", "stressed": true }
+          ],
+          "root": "ת-פ-פ",
+          "rootMeaning": "to beat, to drum",
+          "rootFamily": [
+            {
+              "hebrew": "תֹּף",
+              "transliteration": "TOF",
+              "meaning": "drum, tambourine (base form)"
+            }
+          ],
+          "grammarNote": "בְּ (with) + תֹּף. A hand drum or tambourine — the instrument of Miriam after the crossing of the sea.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "וּמָחוֹל",
+          "transliteration": "u-ma-KHOL",
+          "meaning": "and dance",
+          "syllables": [
+            { "text": "u", "stressed": false },
+            { "text": "ma", "stressed": false },
+            { "text": "KHOL", "stressed": true }
+          ],
+          "root": "ח-ו-ל",
+          "rootMeaning": "to whirl, to dance, to writhe",
+          "rootFamily": [
+            {
+              "hebrew": "מָחוֹל",
+              "transliteration": "ma-KHOL",
+              "meaning": "dance (base form)"
+            },
+            {
+              "hebrew": "חוּל",
+              "transliteration": "KHUL",
+              "meaning": "to whirl, to dance"
+            }
+          ],
+          "grammarNote": "וּ (and) + מָחוֹל (dance). The only non-instrument in the list — dance is included as a form of praise on the same level as the instruments. The body itself is an instrument.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "מָחוֹל — dance — stands between the drum and the strings. In the ancient world, drum and dance were inseparable. The Psalm does not list them apart because they were never experienced apart."
+            }
+          ]
+        },
+        {
+          "hebrew": "הַלְלוּהוּ",
+          "transliteration": "hal-le-LU-hu",
+          "meaning": "praise him!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "LU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [],
+          "grammarNote": "Seventh occurrence.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בְּמִנִּים",
+          "transliteration": "be-min-NIM",
+          "meaning": "with strings, with stringed instruments",
+          "syllables": [
+            { "text": "be", "stressed": false },
+            { "text": "min", "stressed": false },
+            { "text": "NIM", "stressed": true }
+          ],
+          "root": "מ-נ-נ",
+          "rootMeaning": "string, thread — something stretched taut",
+          "rootFamily": [
+            {
+              "hebrew": "מֵן",
+              "transliteration": "MEN",
+              "meaning": "string (rare singular form)"
+            }
+          ],
+          "grammarNote": "בְּ (with) + מִנִּים (strings, plural). A general term for stringed instruments — possibly referring to the whole category rather than a specific one.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "וְעוּגָב",
+          "transliteration": "ve-u-GAV",
+          "meaning": "and the pipe, and the flute",
+          "syllables": [
+            { "text": "ve", "stressed": false },
+            { "text": "u", "stressed": false },
+            { "text": "GAV", "stressed": true }
+          ],
+          "root": "ע-ג-ב",
+          "rootMeaning": "a wind instrument — possibly a reed pipe or flute",
+          "rootFamily": [
+            {
+              "hebrew": "עוּגָב",
+              "transliteration": "u-GAV",
+              "meaning": "pipe, flute (base form)"
+            }
+          ],
+          "grammarNote": "וְ (and) + עוּגָב. The oldest wind instrument in the Bible — mentioned in Genesis 4 as one of the first instruments made. Its exact sound is unknown but it was a breath-driven pipe.",
+          "conceptTag": null,
+          "commentary": []
+        }
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "hebrew": "הַלְלוּהוּ בְצִלְצְלֵי שָׁמַע הַלְלוּהוּ בְּצִלְצְלֵי תְרוּעָה",
+      "english": "Praise him with resounding cymbals — praise him with clashing cymbals",
+      "words": [
+        {
+          "hebrew": "הַלְלוּהוּ",
+          "transliteration": "hal-le-LU-hu",
+          "meaning": "praise him!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "LU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [],
+          "grammarNote": "Eighth occurrence — the cymbals are the last instruments listed, and they are the loudest.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בְצִלְצְלֵי",
+          "transliteration": "be-tsil-tse-LEI",
+          "meaning": "with cymbals of",
+          "syllables": [
+            { "text": "be", "stressed": false },
+            { "text": "tsil", "stressed": false },
+            { "text": "tse", "stressed": false },
+            { "text": "LEI", "stressed": true }
+          ],
+          "root": "צ-ל-ל",
+          "rootMeaning": "to tinkle, to ring, to clang",
+          "rootFamily": [
+            {
+              "hebrew": "צִלְצָל",
+              "transliteration": "tsil-TSAL",
+              "meaning": "cymbal (base form)"
+            },
+            {
+              "hebrew": "צָלַל",
+              "transliteration": "tsa-LAL",
+              "meaning": "to tinkle, to ring out"
+            }
+          ],
+          "grammarNote": "בְּ (with) + צִלְצְלֵי (cymbals of — construct form). The word is in construct, connecting to the word that follows it. You will learn construct chains in Stage 3.",
+          "conceptTag": "construct-chain",
+          "commentary": []
+        },
+        {
+          "hebrew": "שָׁמַע",
+          "transliteration": "SHA-ma",
+          "meaning": "hearing, sound — resounding",
+          "syllables": [
+            { "text": "SHA", "stressed": true },
+            { "text": "ma", "stressed": false }
+          ],
+          "root": "ש-מ-ע",
+          "rootMeaning": "to hear, to listen, to obey",
+          "rootFamily": [
+            {
+              "hebrew": "שָׁמַע",
+              "transliteration": "sha-MA",
+              "meaning": "he heard, he listened"
+            },
+            {
+              "hebrew": "שְׁמַע",
+              "transliteration": "she-MA",
+              "meaning": "hear! — the Shema"
+            }
+          ],
+          "grammarNote": "Used here as a noun meaning sound or hearing — cymbals of sound, meaning loud cymbals that carry far. The root ש-מ-ע gives us the Shema — Hear O Israel — the central declaration of Jewish faith.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "הַלְלוּהוּ",
+          "transliteration": "hal-le-LU-hu",
+          "meaning": "praise him!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "LU", "stressed": true },
+            { "text": "hu", "stressed": false }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [],
+          "grammarNote": "Ninth occurrence — the second pair of cymbals.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בְּצִלְצְלֵי",
+          "transliteration": "be-tsil-tse-LEI",
+          "meaning": "with cymbals of",
+          "syllables": [
+            { "text": "be", "stressed": false },
+            { "text": "tsil", "stressed": false },
+            { "text": "tse", "stressed": false },
+            { "text": "LEI", "stressed": true }
+          ],
+          "root": "צ-ל-ל",
+          "rootMeaning": "to tinkle, to ring, to clang",
+          "rootFamily": [],
+          "grammarNote": "Same word as above — construct form, connecting to תְרוּעָה.",
+          "conceptTag": "construct-chain",
+          "commentary": []
+        },
+        {
+          "hebrew": "תְרוּעָה",
+          "transliteration": "te-ru-AH",
+          "meaning": "a shout, a blast, a clashing cry",
+          "syllables": [
+            { "text": "te", "stressed": false },
+            { "text": "ru", "stressed": false },
+            { "text": "AH", "stressed": true }
+          ],
+          "root": "ר-ו-ע",
+          "rootMeaning": "to shout, to raise a cry",
+          "rootFamily": [
+            {
+              "hebrew": "הָרִיעוּ",
+              "transliteration": "ha-ri-U",
+              "meaning": "shout joyfully! — Psalm 100:1"
+            }
+          ],
+          "grammarNote": "The same root as הָרִיעוּ that opened Psalm 100. The Psalter's Stage 1 journey began with that shout. Now it ends with cymbals of תְרוּעָה — the same word, the same energy, brought to its loudest point.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "The two cymbal types — שָׁמַע (resonant, sustaining) and תְרוּעָה (clashing, percussive) — cover the full range of the instrument's sound. The Psalm is thorough: no sound left out, no moment of silence left unfilled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 6,
+      "hebrew": "כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּיָהּ",
+      "english": "Let everything that breathes praise the LORD — Hallelujah!",
+      "words": [
+        {
+          "hebrew": "כֹּל",
+          "transliteration": "kol",
+          "meaning": "all, every, everything",
+          "syllables": [{ "text": "KOL", "stressed": true }],
+          "root": "כ-ל-ל",
+          "rootMeaning": "to include everything, to complete",
+          "rootFamily": [
+            {
+              "hebrew": "כָּל",
+              "transliteration": "kol",
+              "meaning": "all, every (standard form)"
+            }
+          ],
+          "grammarNote": "The same word you learned in Vocab Lesson 1 — here in a slightly variant spelling, כֹּל instead of כָּל. Same meaning, same word. It opens the final verse and the final claim of the entire Psalter.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "הַנְּשָׁמָה",
+          "transliteration": "han-ne-sha-MAH",
+          "meaning": "the breath, the soul, the living breath",
+          "syllables": [
+            { "text": "han", "stressed": false },
+            { "text": "ne", "stressed": false },
+            { "text": "sha", "stressed": false },
+            { "text": "MAH", "stressed": true }
+          ],
+          "root": "נ-ש-מ",
+          "rootMeaning": "breath, the breath of life",
+          "rootFamily": [
+            {
+              "hebrew": "נְשָׁמָה",
+              "transliteration": "ne-sha-MAH",
+              "meaning": "breath, soul (base form)"
+            },
+            {
+              "hebrew": "נֶשֶׁם",
+              "transliteration": "NE-shem",
+              "meaning": "breath (poetic form)"
+            }
+          ],
+          "grammarNote": "הַ (the) + נְשָׁמָה (breath/soul). The נְשָׁמָה is the breath of life God breathed into Adam in Genesis 2. It is not breath as a bodily function — it is the animating life given by God. Everything that has this breath is called to praise.",
+          "conceptTag": "definite-article",
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "כֹּל הַנְּשָׁמָה — every breath — is wider than every person or every nation. It includes every creature that draws breath. The Psalm ends with the most expansive invitation possible."
+            }
+          ]
+        },
+        {
+          "hebrew": "תְּהַלֵּל",
+          "transliteration": "te-hal-LEL",
+          "meaning": "let it praise, it will praise",
+          "syllables": [
+            { "text": "te", "stressed": false },
+            { "text": "hal", "stressed": false },
+            { "text": "LEL", "stressed": true }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [
+            {
+              "hebrew": "הַלְלוּ",
+              "transliteration": "hal-LU",
+              "meaning": "praise! (imperative)"
+            },
+            {
+              "hebrew": "תְּהִלָּה",
+              "transliteration": "te-hil-LAH",
+              "meaning": "praise, song of praise"
+            }
+          ],
+          "grammarNote": "Piel imperfect — a verb form expressing ongoing or wished-for action. Where הַלְלוּ was a command directed at others, תְּהַלֵּל is a statement about what everything will do or should do. The Piel is the intensified verb family — you will learn it in Stage 5.",
+          "conceptTag": "piel",
+          "commentary": []
+        },
+        {
+          "hebrew": "יָהּ",
+          "transliteration": "YAH",
+          "meaning": "the LORD — short form of יְהוָה",
+          "syllables": [{ "text": "YAH", "stressed": true }],
+          "root": "ה-ו-ה",
+          "rootMeaning": "to be — the self-existent one",
+          "rootFamily": [
+            {
+              "hebrew": "יְהוָה",
+              "transliteration": "Adonai",
+              "meaning": "the LORD (full form)"
+            },
+            {
+              "hebrew": "הַלְלוּיָהּ",
+              "transliteration": "hal-le-lu-YAH",
+              "meaning": "praise the LORD"
+            }
+          ],
+          "grammarNote": "The short poetic form of the divine name, used in poetry and song. You have seen it in הַלְלוּיָהּ from the very beginning. Here it stands alone — the name itself, at the end of everything, as the object of all praise.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "The Psalter began with one man, one choice, one path. It ends with every breath, one name. The whole journey — 150 Psalms — moves from the individual to the universal, from the particular to the total."
+            }
+          ]
+        },
+        {
+          "hebrew": "הַלְלוּיָהּ",
+          "transliteration": "hal-le-lu-YAH",
+          "meaning": "Praise the LORD!",
+          "syllables": [
+            { "text": "hal", "stressed": false },
+            { "text": "le", "stressed": false },
+            { "text": "lu", "stressed": false },
+            { "text": "YAH", "stressed": true }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [
+            {
+              "hebrew": "הַלְלוּ",
+              "transliteration": "hal-LU",
+              "meaning": "praise! (command)"
+            },
+            {
+              "hebrew": "יָהּ",
+              "transliteration": "YAH",
+              "meaning": "short form of the divine name"
+            }
+          ],
+          "grammarNote": "The Psalm opened with הַלְלוּיָהּ and closes with it. The whole structure is a frame — everything between is what praise looks like when it has no limits.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "The final word of the final Psalm is הַלְלוּיָהּ. Not a conclusion, not a summary — an eruption. The Psalter does not end. It overflows."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "vocab-stage1-worship-approach",
+  "type": "vocab",
+  "title": "Worship and Approach",
+  "description": "The words Psalm 100 uses for coming to God — serving, shouting, entering, standing in his courts. These are the verbs and places of worship.",
+  "stage": 1,
+  "targetPsalm": 100,
+  "order": 5,
+  "published": true,
+
+  "words": [
+    {
+      "hebrew": "עָבַד",
+      "transliteration": "a-VAD",
+      "meaning": "to serve, to worship",
+      "note": "עָבַד covers ground that English splits into two separate words — to serve and to worship. In Hebrew they are the same act. Serving God is worshipping him and worshipping him is serving him — there is no separation between the ritual and the relational. The noun עֶבֶד (eved) means servant or slave, and the Psalms frequently describe David and Moses as עֶבֶד יְהוָה — servant of the LORD — the highest title a human being can hold. Psalm 100 opens with עִבְדוּ אֶת יְהוָה בְּשִׂמְחָה — serve the LORD with joy. The command form עִבְדוּ means serve! directed at a group — you will see this change from the base form עָבַד in the quiz. עָבַד is also the root of the Hebrew word for work — עֲבוֹדָה (avodah) — because in biblical thinking meaningful work and worship are not opposites.",
+      "syllables": [
+        { "text": "a", "stressed": false },
+        { "text": "VAD", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "שִׂמְחָה",
+      "transliteration": "sim-KHAH",
+      "meaning": "joy, gladness",
+      "note": "שִׂמְחָה is not quiet contentment — it is exuberant, expressive, often communal joy. The verb שָׂמַח means to rejoice and its forms appear constantly in the Psalms as commands — rejoice in the LORD, be glad and shout for joy. Joy in the Psalms is rarely private. It overflows into song, into shouting, into dancing. Psalm 100 connects שִׂמְחָה directly to worship — serve the LORD with joy, come before him with joyful singing. The implication is that joyless worship is missing something essential. The root appears in the name שִׁמְעוֹן (Simeon) — whose birth his mother described as a cause for rejoicing.",
+      "syllables": [
+        { "text": "sim", "stressed": false },
+        { "text": "KHAH", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "רִנָּה",
+      "transliteration": "ri-NAH",
+      "meaning": "joyful shout, ringing cry, singing",
+      "note": "רִנָּה is sound that cannot be contained — a ringing cry of joy or praise that bursts out of the body. It is not polite applause. The verb רָנַן means to shout, to ring out, to cry aloud for joy. Psalm 100 uses it: בֹּאוּ לְפָנָיו בִּרְנָנָה — come before him with a ringing cry of joy. Some translators say joyful singing, some say shouts of joy — both are reaching for the same thing: sound that is too full to stay quiet. רִנָּה appears alongside שִׂמְחָה constantly as a pair — joy and its vocal expression. When the Psalms want the whole earth to make noise, this is the word they use.",
+      "syllables": [
+        { "text": "ri", "stressed": false },
+        { "text": "NAH", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "שַׁעַר",
+      "transliteration": "SHA-ar",
+      "meaning": "gate",
+      "note": "In ancient Israel the city gate was not just an entrance — it was the center of public life. Legal disputes were settled at the gate, business was conducted there, elders sat there to judge. The gate of the Temple was similarly charged — crossing it meant entering sacred space, leaving the ordinary world behind. Psalm 100 says בֹּאוּ שְׁעָרָיו בְּתוֹדָה — enter his gates with thanksgiving. The plural שְׁעָרָיו means his gates — the suffix on the end means his. The image is of a procession crossing a threshold into God's presence. Every time the Psalms mention the gate, something significant is about to happen — an arrival, a judgment, a welcome.",
+      "syllables": [
+        { "text": "SHA", "stressed": true },
+        { "text": "ar", "stressed": false }
+      ]
+    },
+    {
+      "hebrew": "חָצֵר",
+      "transliteration": "kha-TZER",
+      "meaning": "court, courtyard",
+      "note": "חָצֵר is the open courtyard surrounding the Temple — the space between the gate and the inner sanctuary. Worshippers would gather here, sacrifices were offered here, the great festivals were celebrated here. Psalm 100 says וַחֲצֵרֹתָיו בִּתְהִלָּה — and his courts with praise. The ending on חֲצֵרֹתָיו means his courts (plural with his attached). Psalm 84 says my soul yearns and longs for the courts of the LORD. The court is not the final destination — the inner sanctuary is — but it is where most worshippers stood, and longing for the courts means longing to be near.",
+      "syllables": [
+        { "text": "kha", "stressed": false },
+        { "text": "TZER", "stressed": true }
+      ]
+    }
+  ],
+
+  "quiz": [
+    {
+      "type": "vocab-freetext",
+      "direction": "hebrew-to-english",
+      "hebrew": "עָבַד",
+      "question": "Type the meaning of this word.",
+      "acceptedAnswers": [
+        "to serve",
+        "to worship",
+        "to serve, to worship",
+        "serve",
+        "worship"
+      ],
+      "hint": "It covers both serving and worshipping — in Hebrew they are the same act.",
+      "explanation": "עָבַד means to serve and to worship — one word for both because in biblical thinking they are inseparable. The noun עֶבֶד (servant) and the word for work עֲבוֹדָה come from the same root. Psalm 100 opens with this word: serve the LORD with joy."
+    },
+    {
+      "type": "vocab-pattern",
+      "rootForm": "עָבַד",
+      "derivedForm": "עִבְדוּ",
+      "question": "You learned עָבַד meaning to serve or worship. Psalm 100 opens with עִבְדוּ. The vowels changed and וּ was added at the end. What does עִבְדוּ mean?",
+      "options": [
+        "he served — one person did it in the past",
+        "serving — an ongoing action",
+        "serve! — a command directed at a group",
+        "a servant — someone who serves"
+      ],
+      "correct": 2,
+      "explanation": "עִבְדוּ means serve! — the command form directed at a group. The base form עָבַד means to serve as an infinitive. When you want to command a group to do something in Hebrew, the verb changes its vowels and adds a וּ ending. You do not need to memorize this pattern yet — just recognize that עִבְדוּ comes from עָבַד and means serve! You will learn verb forms properly in Stage 2."
+    },
+    {
+      "type": "vocab-special",
+      "question": "Psalm 100 opens with עִבְדוּ אֶת יְהוָה בְּשִׂמְחָה. You know every piece of this sentence. What does it mean?",
+      "context": "עִבְדוּ = serve! (command to a group). אֶת = direct object marker. יְהוָה = the LORD. בְּ = with. שִׂמְחָה = joy.",
+      "options": [
+        "Praise the LORD, all peoples with joy",
+        "Serve the LORD with joy",
+        "Enter the LORD's gates with joy",
+        "Know that the LORD is God with joy"
+      ],
+      "correct": 1,
+      "explanation": "עִבְדוּ אֶת יְהוָה בְּשִׂמְחָה — serve the LORD with joy. You just parsed a full Hebrew sentence from five separate components across four lessons. This is Psalm 100's opening command — and you already understand every word of it."
+    },
+    {
+      "type": "vocab-special",
+      "question": "Checkpoint — without looking back, what are the five components of עִבְדוּ אֶת יְהוָה בְּשִׂמְחָה?",
+      "context": "This is the same sentence you just parsed. Name the job of each piece.",
+      "options": [
+        "command + and + name + in + praise",
+        "command + object marker + LORD + with + joy",
+        "praise + object marker + God + for + joy",
+        "serve + and + LORD + to + gladness"
+      ],
+      "correct": 1,
+      "explanation": "עִבְדוּ (serve! — command) + אֶת (direct object marker) + יְהוָה (the LORD) + בְּ (with) + שִׂמְחָה (joy). Five components, five lessons, one sentence. If you got this right without hesitation — you are reading Hebrew."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "רִנָּה",
+      "question": "What does this word mean?",
+      "options": [
+        "joy, gladness",
+        "joyful shout, ringing cry",
+        "gate",
+        "steadfast love"
+      ],
+      "correct": 1
+    },
+    {
+      "type": "vocab-special",
+      "question": "In Psalm 100 verse 4, a worshipper moves through two physical spaces in order. What is the correct sequence?",
+      "context": "בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה — Enter his gates with thanksgiving and his courts with praise.",
+      "options": [
+        "Court first, then gate — you stand in the court before entering",
+        "Gate first, then court — you cross the threshold before standing inside",
+        "They are the same space — gate and court mean the same thing",
+        "Court first, then gate, then the inner sanctuary"
+      ],
+      "correct": 1,
+      "explanation": "Gate first (שַׁעַר), then court (חָצֵר). You cross the threshold of the gate to enter, then you stand in the open courtyard inside. The verse follows the worshipper's physical movement inward — thanksgiving at the gate, praise in the court. The structure of the sentence mirrors the structure of the approach."
+    },
+    {
+      "type": "vocab-contrast",
+      "wordA": "שַׁעַר",
+      "wordB": "חָצֵר",
+      "meaningA": "gate — the threshold you cross",
+      "meaningB": "court — the space you stand in",
+      "question": "Both appear in Psalm 100. Which one do you pass through and which one do you stand in?",
+      "options": [
+        "You pass through חָצֵר and stand in שַׁעַר",
+        "You pass through שַׁעַר and stand in חָצֵר"
+      ],
+      "correct": 1,
+      "explanation": "שַׁעַר is the gate — you pass through it. חָצֵר is the courtyard — you stand in it. The movement is inward: cross the gate, enter the court, draw near. Psalm 100 verse 4 traces exactly this path."
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 100,
+      "verseNumber": 4,
+      "hebrew": "בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ לוֹ בָּרְכוּ שְׁמוֹ",
+      "english": "Enter his gates with thanksgiving and his courts with praise — give thanks to him, bless his name",
+      "highlightWord": "שְׁעָרָיו",
+      "question": "The highlighted word is שְׁעָרָיו — שַׁעַר (gate) with an ending attached. What does the ending tell you about these gates?",
+      "options": [
+        "They are plural — more than one gate",
+        "They belong to him — his gates",
+        "They are the gates — with the definite article",
+        "They are big — an intensifying ending"
+      ],
+      "correct": 1,
+      "explanation": "The ending on שְׁעָרָיו means his — so שְׁעָרָיו means his gates. Hebrew shows ownership by attaching an ending directly to the noun. You will learn how these ownership endings work in Stage 3. For now just notice: the root שַׁעַר (gate) is still there, and the ending tells you whose."
+    },
+    {
+      "type": "vocab-pattern",
+      "rootForm": "עָבַד",
+      "derivedForm": "עֲבוֹדָה",
+      "question": "You learned עָבַד meaning to serve or worship. The word עֲבוֹדָה comes from the same root. What does עֲבוֹדָה most likely mean?",
+      "options": [
+        "a servant — someone who serves",
+        "service, worship, work",
+        "a gate — where worship happens",
+        "joy — the feeling of worship"
+      ],
+      "correct": 1,
+      "explanation": "עֲבוֹדָה means service, worship, or work — the noun form of עָבַד. Recognizing a root lets you make educated guesses about related words even before learning them. עֲבוֹדָה appears in modern Hebrew as the word for work — and in Jewish liturgy as the word for the Temple service. Same root, same core meaning across thousands of years."
+    }
+  ]
+}

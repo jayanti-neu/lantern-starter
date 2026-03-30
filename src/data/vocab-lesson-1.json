@@ -1,0 +1,176 @@
+{
+  "id": "vocab-stage1-common-nouns",
+  "type": "vocab",
+  "title": "The 8 Most Common Nouns",
+  "description": "The words that appear more than almost anything else in the Psalms. Learn these and you will recognize something on almost every line.",
+  "stage": 1,
+  "targetPsalm": 117,
+  "order": 1,
+  "published": true,
+
+  "words": [
+    {
+      "hebrew": "יְהוָה",
+      "transliteration": "Adonai",
+      "meaning": "the LORD",
+      "note": "This is the sacred four-letter name of God — the Tetragrammaton, from the Greek for four letters. It is written as יהוה but always read aloud as Adonai, meaning my Lord. The name was considered too holy to pronounce, so readers substituted Adonai whenever they encountered it in the text. You will see יהוה written throughout this app and throughout every Hebrew Bible — always read it as Adonai. Observant Jews often write it as G-d in English for the same reason. The name appears more than 6,800 times in the Hebrew Bible — more than 700 times in the Psalms alone. It is the most frequently occurring word in the entire Hebrew scriptures. Whatever the Psalms are saying, they are saying it to this name.",
+      "syllables": [
+        { "text": "a", "stressed": false },
+        { "text": "do", "stressed": false },
+        { "text": "NAI", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "אֱלֹהִים",
+      "transliteration": "Elohim",
+      "meaning": "God",
+      "note": "Grammatically plural in form — the ים ending usually marks masculine plural — but almost always used with singular verbs when referring to the God of Israel. Scholars debate why. The most common explanation is that it expresses majesty and fullness rather than multiple beings. When you see אֱלֹהִים with a singular verb, it means the one God of Israel.",
+      "syllables": [
+        { "text": "e", "stressed": false },
+        { "text": "lo", "stressed": false },
+        { "text": "HEEM", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "כָּל",
+      "transliteration": "kol",
+      "meaning": "all, every, each",
+      "note": "One of the most versatile words in Biblical Hebrew. It can mean all of something (כָּל הָאָרֶץ — all the earth), every one (כָּל עַם — every people), or the whole of something. You will see it constantly — often attached directly to the next word without a space, connected by a small dash called a maqqef. When you see כָּל at the start of a phrase, train yourself to expect a sweeping claim. The Psalms love this word because praise is never partial — it calls everything and everyone into its orbit. Psalm 150, the final Psalm and your third reading goal, ends with כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ — let everything that has breath praise the LORD. That is כָּל at its most expansive.",
+      "syllables": [{ "text": "KOL", "stressed": true }]
+    },
+    {
+      "hebrew": "עַם",
+      "transliteration": "am",
+      "meaning": "people, nation",
+      "note": "This word carries weight the English people does not fully capture. עַם implies a people bound together by covenant, shared history, or kinship — not just a crowd. The phrase עַם יְהוָה (the people of the LORD) is one of the most charged phrases in the Psalter, carrying centuries of history, promise, and obligation. The opposite concept — גּוֹי (goy), often translated nation or gentile — refers to peoples defined by geography or ethnicity rather than covenant. Psalm 117, your first reading goal, addresses both: כָּל־גּוֹיִם (all nations) and כָּל־הָאֻמִּים (all peoples). Both words appear there because the Psalm is making a universal claim — praise belongs to everyone.",
+      "syllables": [{ "text": "AM", "stressed": true }]
+    },
+    {
+      "hebrew": "אֶרֶץ",
+      "transliteration": "eretz",
+      "meaning": "earth, land",
+      "note": "Depending on context this word means the whole earth (the created world), a specific land (the land of Israel), or simply ground beneath your feet. The same word covers all three — context and the presence or absence of the definite article usually makes it clear. In the creation account, הָאָרֶץ (the earth) is one of the first things named. In the Psalms of praise, כָּל הָאָרֶץ (all the earth) is an invitation for the entire created world to join the chorus. In the Psalms of lament, אֶרֶץ can mean the underworld — the land of the dead. One word, spanning from creation to death, with the promised land somewhere in between.",
+      "syllables": [
+        { "text": "E", "stressed": false },
+        { "text": "retz", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "קוֹל",
+      "transliteration": "qol",
+      "meaning": "voice, sound",
+      "note": "Used for the human voice, the sound of thunder, the sound of music, and the word of God. Psalm 29 uses this word seven times in rapid succession to describe a thunderstorm as the voice of God moving across the world. When you see קוֹל in a Psalm, ask what kind of sound is being described — the answer is usually significant.",
+      "syllables": [{ "text": "QOL", "stressed": true }]
+    },
+    {
+      "hebrew": "שֵׁם",
+      "transliteration": "shem",
+      "meaning": "name",
+      "note": "In biblical thinking a name is not just a label — it represents the person's identity, reputation, and presence. To praise God's שֵׁם is to praise God himself. To act for the sake of his name means acting in a way that reflects who he truly is. This is why Psalm 23 says he leads me in right paths לְמַעַן שְׁמוֹ — for the sake of his name. His reputation is at stake in how he treats his people. The name also functions as a way of speaking about God's presence without saying God is literally there — in later Jewish thought the שֵׁם (the Name) became a way of referring to God himself, used to avoid casual use of the divine name.",
+      "syllables": [{ "text": "SHEM", "stressed": true }]
+    },
+    {
+      "hebrew": "יוֹם",
+      "transliteration": "yom",
+      "meaning": "day",
+      "note": "Simple in meaning but rich in use. יוֹם can mean a literal 24-hour day, a general period of time, or an appointed moment — as in יוֹם יְהוָה, the Day of the LORD, a phrase referring to a decisive moment of divine action in history. Its plural יָמִים (yamim) means days or a long time. The phrase כָּל יוֹם (every day) or יוֹם וָלַיְלָה (day and night) appears in Psalms about constant meditation and prayer — Psalm 1 uses day and night to describe someone who never stops thinking about God's teaching. Time in the Psalms is rarely neutral — every day is either a day of praise or a day of need.",
+      "syllables": [{ "text": "YOM", "stressed": true }]
+    }
+  ],
+
+  "quiz": [
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "יְהוָה",
+      "question": "What does this word mean?",
+      "options": ["God", "the LORD", "name", "people, nation"],
+      "correct": 1
+    },
+    {
+      "type": "vocab-special",
+      "question": "יְהוָה is written one way but always read aloud as something else. What is it read as?",
+      "context": "The name was considered too holy to pronounce. Readers substituted another word whenever they encountered it in the text.",
+      "options": ["Elohim", "El Shaddai", "Adonai", "HaShem"],
+      "correct": 2,
+      "explanation": "יְהוָה is always read as Adonai — 'my Lord'. You will see יהוה written throughout this app and throughout every Hebrew Bible. Always read it as Adonai. HaShem ('the Name') is also used in daily speech by observant Jews, but Adonai is the traditional liturgical reading."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "אֱלֹהִים",
+      "question": "What does this word mean?",
+      "options": ["the LORD", "voice, sound", "God", "all, every"],
+      "correct": 2
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "english-to-hebrew",
+      "hebrew": "עַם",
+      "question": "Which word means 'people, nation'?",
+      "options": ["אֶרֶץ", "יוֹם", "כָּל", "עַם"],
+      "correct": 3
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "אֶרֶץ",
+      "question": "What does this word mean?",
+      "options": ["voice, sound", "earth, land", "name", "people, nation"],
+      "correct": 1
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "english-to-hebrew",
+      "hebrew": "כָּל",
+      "question": "Which word means 'all, every'?",
+      "options": ["שֵׁם", "קוֹל", "כָּל", "אֱלֹהִים"],
+      "correct": 2
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 117,
+      "verseNumber": 1,
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "english": "Praise the LORD, all nations — acclaim him, all peoples",
+      "highlightWord": "כָּל",
+      "question": "This is the first verse of Psalm 117 — the first Psalm you will read. Find the highlighted word. What does it mean here?",
+      "options": ["praise", "nations", "all, every", "LORD"],
+      "correct": 2,
+      "explanation": "כָּל means 'all' or 'every' — and you can see it appears twice in this single verse. 'All nations... all peoples.' This is one of the most universal verses in the entire Psalter. You just read part of Psalm 117 in Hebrew."
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 117,
+      "verseNumber": 1,
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "english": "Praise the LORD, all nations — acclaim him, all peoples",
+      "highlightWord": "יְהוָה",
+      "question": "You can see יְהוָה in this verse. What is it — and how do you read it aloud?",
+      "options": [
+        "Elohim — God",
+        "Adonai — the LORD",
+        "El — the Mighty One",
+        "HaShem — the Name"
+      ],
+      "correct": 1,
+      "explanation": "יְהוָה is always read aloud as Adonai. In translation it appears as 'the LORD' in small capitals — that convention signals the sacred name in English Bibles. Now you know what it means when you see it."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "שֵׁם",
+      "question": "What does this word mean?",
+      "options": ["day", "all, every", "name", "voice, sound"],
+      "correct": 2
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "english-to-hebrew",
+      "hebrew": "יוֹם",
+      "question": "Which word means 'day'?",
+      "options": ["קוֹל", "יוֹם", "שֵׁם", "עַם"],
+      "correct": 1
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "vocab-stage1-theological",
+  "type": "vocab",
+  "title": "Theological Vocabulary",
+  "description": "The words the Psalms use most to talk about God, worship, and the relationship between Creator and creation. These appear in almost every Psalm of praise.",
+  "stage": 1,
+  "targetPsalm": 117,
+  "order": 2,
+  "published": true,
+
+  "words": [
+    {
+      "hebrew": "הַלְלוּ",
+      "transliteration": "hal-LU",
+      "meaning": "praise! (a command to a group)",
+      "note": "This is where the word Hallelujah comes from — הַלְלוּיָהּ literally means 'praise the LORD', combining הַלְלוּ (praise!) with יָהּ, a short form of the divine name. When Psalms open or close with הַלְלוּיָהּ, they are doing exactly what the word says — bursting into praise before a single line of poetry has been sung. The root ה-ל-ל means to shine, to boast, to make a show of something. Praise in Hebrew is not quiet or private — it is a public, exuberant declaration.",
+      "syllables": [
+        { "text": "hal", "stressed": false },
+        { "text": "LU", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "תְּהִלָּה",
+      "transliteration": "te-hil-LAH",
+      "meaning": "praise, song of praise",
+      "note": "The entire book of Psalms is called תְּהִלִּים (Tehillim) in Hebrew — the plural of this word. So the book named Psalms in English is literally called Praises in Hebrew. That tells you something important about what the book is ultimately about — even the darkest psalms of lament are moving toward praise. The lament is not the destination. The Psalms that begin in the pit almost always end looking up. תְּהִלָּה shares its root with הַלְלוּ — both come from ה-ל-ל, to shine, to make brilliant. Praise is what happens when something becomes so bright you cannot stay silent about it.",
+      "syllables": [
+        { "text": "te", "stressed": false },
+        { "text": "hil", "stressed": false },
+        { "text": "LAH", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "חֶסֶד",
+      "transliteration": "KHE-sed",
+      "meaning": "steadfast love, loyal love, lovingkindness",
+      "note": "No single English word captures חֶסֶד. It describes a love that is bound by covenant — faithful, persistent, unbreakable. It is the love that keeps showing up even when it has every reason not to. Translators have tried mercy, kindness, faithfulness, loyal love, steadfast love — none is quite right. The word implies an obligation freely chosen and then honored beyond what was required. It is the opposite of the minimum. When the Psalms describe God's חֶסֶד they are saying: he does not merely keep his promises, he overflows them. It appears in the final verse of Psalm 117 and is the emotional climax of the whole Psalm. In Psalm 117 you will see it as חַסְדּוֹ — his steadfast love — with an ending attached meaning his.",
+      "syllables": [
+        { "text": "KHE", "stressed": true },
+        { "text": "sed", "stressed": false }
+      ]
+    },
+    {
+      "hebrew": "אֱמֶת",
+      "transliteration": "e-MET",
+      "meaning": "truth, faithfulness, reliability",
+      "note": "אֱמֶת is often paired with חֶסֶד — love and truth together. Where חֶסֶד describes the warmth of God's commitment, אֱמֶת describes its reliability. He does not change. What he says is what he does. The word is built from the root א-מ-נ, from which we also get אָמֵן — Amen. When you say Amen you are saying: this is true, this is reliable, I stake myself on it. אֱמֶת are also the last three letters of the Torah — one from the beginning of the alphabet, one from the middle, one from the end — suggesting that truth encompasses everything, from first to last. In Psalm 117 you will see it as וֶאֱמֶת — and the faithfulness — with a small prefix meaning and attached to the front.",
+      "syllables": [
+        { "text": "e", "stressed": false },
+        { "text": "MET", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "מֶלֶךְ",
+      "transliteration": "ME-lekh",
+      "meaning": "king",
+      "note": "One of the central images of the Psalms is God as king — enthroned above the universe, ruling with justice and power. מֶלֶךְ appears constantly, sometimes referring to earthly kings (especially David and Solomon), sometimes to God himself. The Psalms of Enthronement — 93, 96, 97, 98, 99 — all circle around this image, some of them opening with the declaration יְהוָה מָלָךְ, the LORD reigns. The related verb מָלַךְ means to reign or to become king, and the noun מַלְכוּת means kingdom or reign. Recognizing this root will help you understand who is being praised or petitioned in any given Psalm.",
+      "syllables": [
+        { "text": "ME", "stressed": true },
+        { "text": "lekh", "stressed": false }
+      ]
+    },
+    {
+      "hebrew": "בָּרַךְ",
+      "transliteration": "ba-RAKH",
+      "meaning": "to bless",
+      "note": "This verb appears in two directions throughout the Psalms — humans bless God (meaning they praise and honor him), and God blesses humans (meaning he bestows goodness and flourishing on them). The same word moves in both directions. The root ב-ר-כ is related to the word for knee — בֶּרֶךְ (berekh). Some scholars suggest that blessing originally involved kneeling, an act of submission from which goodness then flowed. The noun form בְּרָכָה (berakhah) means a blessing, and the plural בְּרָכוֹת (berakhot) is the Hebrew name for blessings — the short prayers said before eating, lighting candles, and dozens of other moments in Jewish life. Every berakhah begins: בָּרוּךְ אַתָּה יְהוָה — Blessed are you, LORD.",
+      "syllables": [
+        { "text": "ba", "stressed": false },
+        { "text": "RAKH", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "יָשַׁע",
+      "transliteration": "ya-SHA",
+      "meaning": "to save, to deliver",
+      "note": "The root of the name Joshua — יָשַׁע means to rescue, to bring into a wide open space from a narrow one. That spatial image is important: salvation in Hebrew is not primarily an abstract theological concept but a physical deliverance — from enemies, from water, from pit, from death. The noun יְשׁוּעָה (yeshuah) means salvation and appears dozens of times in the Psalms. The name Joshua in Hebrew is יְהוֹשֻׁעַ — the LORD saves. When the Psalms cry out for God to save, this is the word they use. Psalm 118, one of the most triumphant in the Psalter, contains the phrase אָנָּא יְהוָה הוֹשִׁיעָה נָּא — Please LORD, save us now — which became the origin of the word Hosanna.",
+      "syllables": [
+        { "text": "ya", "stressed": false },
+        { "text": "SHA", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "צַדִּיק",
+      "transliteration": "tsad-DEEK",
+      "meaning": "righteous, just person",
+      "note": "The Psalms are built on the contrast between the צַדִּיק (righteous person) and the רָשָׁע (rasha — wicked person). The righteous person is not perfect — they are someone living in faithfulness to God, oriented toward him even when they fail. Psalm 1, which you will read in Stage 2, opens with this contrast and never lets it go. The root צ-ד-ק also gives us צְדָקָה (tzedakah) — righteousness. In later Jewish tradition tzedakah came to specifically mean charitable giving, because giving generously to those in need is what righteousness looks like when it becomes action. The righteous person in the Psalms is not just spiritually oriented — they act.",
+      "syllables": [
+        { "text": "tsad", "stressed": false },
+        { "text": "DEEK", "stressed": true }
+      ]
+    }
+  ],
+
+  "quiz": [
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "הַלְלוּ",
+      "question": "What does this word mean?",
+      "options": [
+        "to bless",
+        "to save",
+        "praise! (a command)",
+        "song of praise"
+      ],
+      "correct": 2
+    },
+    {
+      "type": "vocab-special",
+      "question": "הַלְלוּיָהּ is one of the most recognized words in the world. What does it literally mean in Hebrew?",
+      "context": "It combines two Hebrew words you now know.",
+      "options": [
+        "Blessed is the LORD",
+        "Praise the LORD",
+        "The LORD saves",
+        "Glory to God"
+      ],
+      "correct": 1,
+      "explanation": "הַלְלוּיָהּ = הַלְלוּ (praise!) + יָהּ (a short form of יְהוָה). Literally: Praise the LORD. It appears at the opening or closing of many Psalms. Now when you hear it anywhere in the world, you know exactly what it means in Hebrew."
+    },
+    {
+      "type": "vocab-freetext",
+      "direction": "hebrew-to-english",
+      "hebrew": "חֶסֶד",
+      "question": "Type the meaning of this word. There is more than one right answer.",
+      "acceptedAnswers": [
+        "steadfast love",
+        "loyal love",
+        "lovingkindness",
+        "loving kindness",
+        "covenant love",
+        "faithful love",
+        "kindness",
+        "mercy"
+      ],
+      "hint": "It describes a love that is bound by covenant — persistent and unbreakable.",
+      "explanation": "חֶסֶד has no perfect English equivalent. Steadfast love, loyal love, lovingkindness — all are accepted because none fully captures it. The important thing is what it means: a love that keeps showing up. You will see this word in almost every Psalm of praise."
+    },
+    {
+      "type": "vocab-pattern",
+      "rootForm": "חֶסֶד",
+      "derivedForm": "חַסְדּוֹ",
+      "question": "You learned חֶסֶד. In Psalm 117 you will see חַסְדּוֹ. What does the וֹ ending add?",
+      "options": [
+        "It makes the word plural — his loves",
+        "It adds the meaning his — his steadfast love",
+        "It turns the noun into a verb — he loved",
+        "It adds the meaning for — for steadfast love"
+      ],
+      "correct": 1,
+      "explanation": "The וֹ ending means his — so חַסְדּוֹ means his steadfast love. Hebrew attaches ownership directly to the word rather than using a separate word like his or my. You will learn this properly in Stage 3. For now just notice: the ending changed the word but the root חסד is still there."
+    },
+    {
+      "type": "vocab-pattern",
+      "rootForm": "אֱמֶת",
+      "derivedForm": "וֶאֱמֶת",
+      "question": "You learned אֱמֶת. In Psalm 117 you will see וֶאֱמֶת. What did the וְ prefix add?",
+      "options": [
+        "It adds the meaning the — the faithfulness",
+        "It adds the meaning and — and the faithfulness",
+        "It adds the meaning of — of faithfulness",
+        "It makes the word a verb — he was faithful"
+      ],
+      "correct": 1,
+      "explanation": "The prefix וְ means and — one of the most common prefixes in Biblical Hebrew. It attaches directly to the front of a word. So וֶאֱמֶת means and the faithfulness. In Psalm 117 the full phrase is his steadfast love and the faithfulness of the LORD — חֶסֶד and אֱמֶת side by side, as they so often are."
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 117,
+      "verseNumber": 2,
+      "hebrew": "כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶאֱמֶת־יְהוָה לְעוֹלָם הַלְלוּיָהּ",
+      "english": "For his steadfast love is mighty over us, and the faithfulness of the LORD endures forever — Hallelujah!",
+      "highlightWord": "חַסְדּוֹ",
+      "question": "This is the second and final verse of Psalm 117. The highlighted word is חַסְדּוֹ. What does it mean?",
+      "options": ["his truth", "his praise", "his king", "his steadfast love"],
+      "correct": 3,
+      "explanation": "חַסְדּוֹ means his steadfast love — the emotional heart of Psalm 117. Two verses. The whole Psalm builds to this moment: his love is mighty over us, his faithfulness endures forever. הַלְלוּיָהּ."
+    },
+    {
+      "type": "vocab-contrast",
+      "wordA": "צַדִּיק",
+      "wordB": "רָשָׁע",
+      "meaningA": "righteous person",
+      "meaningB": "wicked person",
+      "question": "These two words are opposites and appear as a pair throughout the Psalms — especially Psalm 1. Which describes someone living in faithfulness to God?",
+      "options": ["רָשָׁע", "צַדִּיק"],
+      "correct": 1,
+      "explanation": "צַדִּיק is the righteous person — someone living in line with God. רָשָׁע is the wicked person — someone turned away from him. Psalm 1 is built entirely on this contrast. When you read it in Stage 2 you will see both words immediately. Remember them as a pair."
+    },
+    {
+      "type": "vocab-freetext",
+      "direction": "hebrew-to-english",
+      "hebrew": "יָשַׁע",
+      "question": "Type the meaning of this word.",
+      "acceptedAnswers": [
+        "to save",
+        "to deliver",
+        "to rescue",
+        "save",
+        "deliver",
+        "rescue"
+      ],
+      "hint": "Think about what Joshua did — he led people into the promised land.",
+      "explanation": "יָשַׁע means to save or to deliver. It is the root of the name Joshua — יְהוֹשֻׁעַ — which means the LORD saves. The noun form יְשׁוּעָה (yeshuah — salvation) appears dozens of times in the Psalms. Every cry for salvation in the Psalter comes from this root."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "english-to-hebrew",
+      "hebrew": "בָּרַךְ",
+      "question": "Which word means 'to bless'?",
+      "options": ["יָשַׁע", "בָּרַךְ", "הַלְלוּ", "מֶלֶךְ"],
+      "correct": 1
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "english-to-hebrew",
+      "hebrew": "מֶלֶךְ",
+      "question": "Which word means 'king'?",
+      "options": ["תְּהִלָּה", "צַדִּיק", "אֱמֶת", "מֶלֶךְ"],
+      "correct": 3
+    }
+  ]
+}

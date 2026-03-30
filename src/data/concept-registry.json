@@ -1,0 +1,249 @@
+{
+  "definite-article": {
+    "lessonId": "grammar-stage1-article",
+    "plainEnglishName": "The word 'the'",
+    "stage": 1,
+    "technicalName": "Definite article (ה)",
+    "briefReminder": "The prefix הַ/הָ/הֶ means 'the' — it attaches directly to the word instead of standing alone."
+  },
+
+  "attached-preposition": {
+    "lessonId": "grammar-stage1-article",
+    "plainEnglishName": "Attached small words",
+    "stage": 1,
+    "technicalName": "Inseparable prepositions (בְּ לְ כְּ מִ)",
+    "briefReminder": "The prefixes בְּ (in/with), לְ (to/for), כְּ (like/as), and מִ (from) attach directly to the word they belong to."
+  },
+
+  "direct-object-marker": {
+    "lessonId": "grammar-stage1-et",
+    "plainEnglishName": "The invisible signal word",
+    "stage": 1,
+    "technicalName": "Direct object marker (אֵת)",
+    "briefReminder": "אֵת has no English translation — it simply marks the next word as the direct object of the verb."
+  },
+
+  "noun-gender": {
+    "lessonId": "grammar-stage1-nouns",
+    "plainEnglishName": "He-words and she-words",
+    "stage": 1,
+    "technicalName": "Noun gender (masculine and feminine)",
+    "briefReminder": "Every Hebrew noun is either masculine or feminine. Most feminine nouns end in ה or ת."
+  },
+
+  "noun-plural": {
+    "lessonId": "grammar-stage1-nouns",
+    "plainEnglishName": "More than one",
+    "stage": 1,
+    "technicalName": "Plural nouns",
+    "briefReminder": "Masculine plurals add ִים, feminine plurals add וֹת. Some common words have irregular plurals."
+  },
+
+  "root-system": {
+    "lessonId": "grammar-stage2-roots",
+    "plainEnglishName": "The three-letter core",
+    "stage": 2,
+    "technicalName": "Root system (shoresh)",
+    "briefReminder": "Most Hebrew words share a three-letter root. Words from the same root are related in meaning — recognizing the root unlocks the word."
+  },
+
+  "weak-root": {
+    "lessonId": "grammar-stage2-roots",
+    "plainEnglishName": "Roots with vanishing letters",
+    "stage": 2,
+    "technicalName": "Weak roots",
+    "briefReminder": "Some roots have weak letters (נ י ו ה) that drop out or transform when the word is formed. The root is still there — a letter just went quiet."
+  },
+
+  "qal-perfect": {
+    "lessonId": "grammar-stage2-qal-perfect",
+    "plainEnglishName": "Done-action verb",
+    "stage": 2,
+    "technicalName": "Qal perfect",
+    "briefReminder": "A completed action. The ending tells you who did it — שָׁמַר (he kept), שָׁמְרָה (she kept), שָׁמַרְתִּי (I kept)."
+  },
+
+  "qal-imperfect": {
+    "lessonId": "grammar-stage2-qal-imperfect",
+    "plainEnglishName": "Ongoing or future verb",
+    "stage": 2,
+    "technicalName": "Qal imperfect",
+    "briefReminder": "An ongoing or future action. Prefixes and suffixes together tell you who — יִשְׁמֹר (he will keep), אֶשְׁמֹר (I will keep)."
+  },
+
+  "word-order": {
+    "lessonId": "grammar-stage2-word-order",
+    "plainEnglishName": "Hebrew word order",
+    "stage": 2,
+    "technicalName": "VSO word order and topic fronting",
+    "briefReminder": "Hebrew poetry often puts the most important word first — not always verb-subject-object. The first word in a line usually carries the emotional weight."
+  },
+
+  "participle": {
+    "lessonId": "grammar-stage3-participle",
+    "plainEnglishName": "The -ing word",
+    "stage": 3,
+    "technicalName": "Qal participle",
+    "briefReminder": "Describes someone actively doing something right now — שֹׁמֵר means 'one who keeps' or 'a keeper' or 'keeping'. It acts like a noun and an adjective at once."
+  },
+
+  "pronominal-suffix-noun": {
+    "lessonId": "grammar-stage3-suffixes-nouns",
+    "plainEnglishName": "Ownership endings on nouns",
+    "stage": 3,
+    "technicalName": "Pronominal suffixes on nouns",
+    "briefReminder": "Ownership is shown by adding an ending directly to the noun — רֹעִי (my shepherd), רֹעֶךָ (your shepherd), רֹעֵהוּ (his shepherd)."
+  },
+
+  "pronominal-suffix-verb": {
+    "lessonId": "grammar-stage3-suffixes-verbs",
+    "plainEnglishName": "Ownership endings on verbs",
+    "stage": 3,
+    "technicalName": "Pronominal suffixes on verbs",
+    "briefReminder": "A verb can have the object built right into it — שְׁמָרַנִי means 'he kept me'. The נִי ending means 'me'."
+  },
+
+  "construct-chain": {
+    "lessonId": "grammar-stage3-construct",
+    "plainEnglishName": "The 'of' connection",
+    "stage": 3,
+    "technicalName": "Construct chain (smichut)",
+    "briefReminder": "Two nouns joined without the word 'of' — בֵּית יְהוָה is 'house of the LORD'. The first noun changes slightly in form to show it belongs to what follows."
+  },
+
+  "adjective": {
+    "lessonId": "grammar-stage3-adjectives",
+    "plainEnglishName": "Describing words",
+    "stage": 3,
+    "technicalName": "Adjectives — agreement in gender and number",
+    "briefReminder": "Adjectives follow the noun they describe and must match its gender and number — הָאִישׁ הַטּוֹב (the good man), הָאִשָּׁה הַטּוֹבָה (the good woman)."
+  },
+
+  "lament-structure": {
+    "lessonId": "grammar-stage4-lament",
+    "plainEnglishName": "The shape of a cry",
+    "stage": 4,
+    "technicalName": "Lament psalm structure",
+    "briefReminder": "Lament psalms follow a pattern: address to God → complaint → expression of trust → petition → vow of praise. Recognizing the pattern helps you follow the emotional movement."
+  },
+
+  "parallelism": {
+    "lessonId": "grammar-stage4-parallelism",
+    "plainEnglishName": "The echo pattern",
+    "stage": 4,
+    "technicalName": "Poetic parallelism",
+    "briefReminder": "Hebrew poetry rarely says something once. The second line echoes, deepens, or contrasts the first. Reading both lines together gives the full meaning."
+  },
+
+  "relative-clause": {
+    "lessonId": "grammar-stage4-asher",
+    "plainEnglishName": "The connecting word",
+    "stage": 4,
+    "technicalName": "Relative pronoun אֲשֶׁר",
+    "briefReminder": "אֲשֶׁר means 'who', 'which', or 'that' — it connects a description to the word it describes. אַשְׁרֵי הָאִישׁ אֲשֶׁר — 'blessed is the man who...'"
+  },
+
+  "waw-consecutive": {
+    "lessonId": "grammar-stage4-waw",
+    "plainEnglishName": "The story-chain",
+    "stage": 4,
+    "technicalName": "Waw-consecutive",
+    "briefReminder": "וַ at the start of a verb links past events in sequence — 'and then... and then...'. Common in narrative Psalms recalling history. Less frequent in lyric poetry."
+  },
+
+  "piel": {
+    "lessonId": "grammar-stage5-binyanim",
+    "plainEnglishName": "The intensifying verb family",
+    "stage": 5,
+    "technicalName": "Piel binyan",
+    "briefReminder": "Piel intensifies or repeats the root's action — שִׁבֵּר means 'he shattered' (more intense than just 'he broke'). Recognized by the doubled middle root letter."
+  },
+
+  "niphal": {
+    "lessonId": "grammar-stage5-binyanim",
+    "plainEnglishName": "The passive or reflexive verb family",
+    "stage": 5,
+    "technicalName": "Niphal binyan",
+    "briefReminder": "Niphal is often passive ('it was done') or reflexive ('he did it to himself'). Recognized by the נִ prefix or the characteristic vowel pattern."
+  },
+
+  "hiphil": {
+    "lessonId": "grammar-stage5-binyanim",
+    "plainEnglishName": "The causing verb family",
+    "stage": 5,
+    "technicalName": "Hiphil binyan",
+    "briefReminder": "Hiphil means causing something to happen — הִגְדִּיל means 'he caused to be great / he magnified'. Recognized by the הִ prefix."
+  },
+
+  "hitpael": {
+    "lessonId": "grammar-stage5-binyanim",
+    "plainEnglishName": "The doing-it-to-yourself verb family",
+    "stage": 5,
+    "technicalName": "Hitpael binyan",
+    "briefReminder": "Hitpael is reflexive — the subject does the action to themselves. הִתְהַלֵּךְ means 'he walked about / conducted himself'. Recognized by the הִתְ prefix."
+  },
+
+  "cohortative": {
+    "lessonId": "grammar-stage5-cohortative",
+    "plainEnglishName": "The 'let me' verb",
+    "stage": 5,
+    "technicalName": "Cohortative",
+    "briefReminder": "A first-person wish or resolve — אֲשִׁירָה means 'let me sing' or 'I will sing (with resolve)'. Recognized by the ה suffix added to a first-person imperfect."
+  },
+
+  "jussive": {
+    "lessonId": "grammar-stage5-jussive",
+    "plainEnglishName": "The 'may he' verb",
+    "stage": 5,
+    "technicalName": "Jussive",
+    "briefReminder": "A third-person wish — יְבָרֶכְךָ means 'may he bless you'. Often identical to the imperfect but shorter in form. Context usually makes it clear."
+  },
+
+  "infinitive-construct": {
+    "lessonId": "grammar-stage5-infinitives",
+    "plainEnglishName": "The 'to do' form",
+    "stage": 5,
+    "technicalName": "Infinitive construct",
+    "briefReminder": "The 'to ___' form of a verb — לִשְׁמֹר means 'to keep'. Often preceded by לְ. Acts like a verbal noun."
+  },
+
+  "infinitive-absolute": {
+    "lessonId": "grammar-stage5-infinitives",
+    "plainEnglishName": "The emphasis doubler",
+    "stage": 5,
+    "technicalName": "Infinitive absolute",
+    "briefReminder": "When a verb is immediately preceded by its own infinitive absolute form, it adds strong emphasis — שָׁמוֹר תִּשְׁמֹר means 'you shall surely keep'."
+  },
+
+  "archaic-form": {
+    "lessonId": "grammar-stage6-archaic",
+    "plainEnglishName": "Ancient poetic forms",
+    "stage": 6,
+    "technicalName": "Archaic and poetic verb forms",
+    "briefReminder": "Some Psalms use very old Hebrew forms not found elsewhere — longer imperfects, archaic pronouns, unusual spellings. They signal great age and poetic weight."
+  },
+
+  "guttural": {
+    "lessonId": "grammar-stage6-gutturals",
+    "plainEnglishName": "The throat letters",
+    "stage": 6,
+    "technicalName": "Guttural letters (א ה ח ע)",
+    "briefReminder": "The four guttural letters (aleph, he, chet, ayin) resist doubling and prefer certain vowels. They cause small but predictable changes in surrounding forms."
+  },
+
+  "ellipsis": {
+    "lessonId": "grammar-stage6-ellipsis",
+    "plainEnglishName": "The implied word",
+    "stage": 6,
+    "technicalName": "Poetic ellipsis",
+    "briefReminder": "Hebrew poetry sometimes omits a word that is implied from the parallel line — the gap is intentional and creates compression and force."
+  },
+
+  "acrostic": {
+    "lessonId": "grammar-stage6-acrostic",
+    "plainEnglishName": "The alphabet poem",
+    "stage": 6,
+    "technicalName": "Acrostic structure",
+    "briefReminder": "Psalm 119 is built on the Hebrew alphabet — each of the 22 stanzas opens with a successive letter. The structure itself is a statement about completeness and order."
+  }
+}

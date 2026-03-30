@@ -1,0 +1,169 @@
+{
+  "id": "vocab-stage1-character-covenant",
+  "type": "vocab",
+  "title": "Character and Covenant",
+  "description": "The words Psalm 100 uses to describe who God is and the relationship he holds with his people — goodness, faithfulness, and the shepherd and flock image that runs through the whole Psalter.",
+  "stage": 1,
+  "targetPsalm": 100,
+  "order": 6,
+  "published": true,
+
+  "words": [
+    {
+      "hebrew": "טוֹב",
+      "transliteration": "tov",
+      "meaning": "good, goodness",
+      "note": "טוֹב is the first evaluative word in the entire Bible — after each act of creation in Genesis 1, God sees that it is טוֹב. It means good in the fullest sense: beautiful, pleasant, beneficial, morally right, fitting. When the Psalms say כִּי טוֹב יְהוָה — for the LORD is good — they are not making a mild observation. They are saying he is the source and standard of goodness itself. The word appears as both adjective (good) and noun (goodness). In modern Hebrew טוֹב is used constantly — as a response meaning good or fine, in greetings, in blessings. Hearing it in Psalm 100 should feel like recognizing something that has been there all along.",
+      "syllables": [{ "text": "TOV", "stressed": true }]
+    },
+    {
+      "hebrew": "דּוֹר",
+      "transliteration": "dor",
+      "meaning": "generation",
+      "note": "דּוֹר refers to a generation of people — all those alive at the same time, or a period of time defined by a generation. The phrase דּוֹר וָדוֹר (dor va-dor) — generation to generation, generation after generation — is one of the most rhythmic and resonant phrases in the Psalter. Psalm 100 ends with it: אֱמוּנָתוֹ לְדֹר וָדֹר — his faithfulness to generation after generation. The repetition enacts what it describes — the phrase keeps going just as the generations keep going. When you see דּוֹר, think continuity — something being passed from one age to the next without interruption.",
+      "syllables": [{ "text": "DOR", "stressed": true }]
+    },
+    {
+      "hebrew": "אֱמוּנָה",
+      "transliteration": "e-mu-NAH",
+      "meaning": "faithfulness, reliability, trustworthiness",
+      "note": "אֱמוּנָה shares its root with אֱמֶת (truth) and with אָמֵן (Amen) — all from the root א-מ-נ meaning firm, reliable, established. Where אֱמֶת is truth as a quality, אֱמוּנָה is faithfulness as a practice — the ongoing, active reliability of someone who keeps showing up. In modern Hebrew אֱמוּנָה means faith or belief. In biblical Hebrew it leans more toward trustworthiness — the quality of being someone others can count on. Psalm 100 ends with אֱמוּנָתוֹ לְדֹר וָדֹר — his faithfulness to generation after generation. The suffix וֹ means his. The three words אֱמֶת, אֱמוּנָה, and אָמֵן are a family — each one a different facet of the same bedrock quality.",
+      "syllables": [
+        { "text": "e", "stressed": false },
+        { "text": "mu", "stressed": false },
+        { "text": "NAH", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "רֹעֶה",
+      "transliteration": "ro-EH",
+      "meaning": "shepherd, one who tends",
+      "note": "רֹעֶה is a participle — the -ing word form you will learn properly in Stage 3. It means one who shepherds or one who is shepherding — an active, ongoing role rather than a title. The root ר-ע-ה means to tend, to graze, to shepherd. It appears in Psalm 23 — the most famous Psalm in the world — in the very first verse: יְהוָה רֹעִי, the LORD is my shepherd. There רֹעִי means my shepherd — the יִ suffix means my. In Psalm 100 the image is the same: הוּא עָשָׂנוּ וְלוֹ אֲנַחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ — we are his people and the sheep of his pasture. The shepherd image in the Psalms is never sentimental — it carries the weight of protection, provision, guidance, and the shepherd's willingness to put himself between the flock and danger.",
+      "syllables": [
+        { "text": "ro", "stressed": false },
+        { "text": "EH", "stressed": true }
+      ]
+    },
+    {
+      "hebrew": "צֹאן",
+      "transliteration": "tson",
+      "meaning": "flock, sheep",
+      "note": "צֹאן is a collective noun — it refers to a flock as a whole rather than individual sheep. It can mean sheep, goats, or a mixed flock. In the ancient Near East, being a shepherd was not a marginal occupation — the great patriarchs were shepherds, David was a shepherd before he was a king, and the image of God as shepherd carrying his flock was one of the most powerful theological metaphors available. Psalm 100 uses it: וְצֹאן מַרְעִיתוֹ — and the sheep of his pasture. מַרְעִית means pasture (from the same root as רֹעֶה) and the suffix וֹ means his. So the full phrase is: the sheep of his pasture — a flock cared for, fed, led, and known by name.",
+      "syllables": [{ "text": "TSON", "stressed": true }]
+    }
+  ],
+
+  "quiz": [
+    {
+      "type": "vocab-freetext",
+      "direction": "hebrew-to-english",
+      "hebrew": "טוֹב",
+      "question": "Type the meaning of this word.",
+      "acceptedAnswers": [
+        "good",
+        "goodness",
+        "good, goodness",
+        "fine",
+        "beautiful",
+        "pleasant"
+      ],
+      "hint": "It is the first evaluative word in the entire Bible — God uses it after each act of creation.",
+      "explanation": "טוֹב means good or goodness — in the fullest sense: beautiful, beneficial, morally right, fitting. When the Psalms say the LORD is טוֹב they are saying he is the source and standard of goodness itself. In modern Hebrew you hear it constantly as a response meaning good or fine."
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 100,
+      "verseNumber": 5,
+      "hebrew": "כִּי טוֹב יְהוָה לְעֹלָם חַסְדּוֹ וְעַד דֹּר וָדֹר אֱמוּנָתוֹ",
+      "english": "For the LORD is good — his steadfast love endures forever, his faithfulness to all generations",
+      "highlightWord": "טוֹב",
+      "question": "This is the final verse of Psalm 100. The highlighted word is טוֹב. What is the verse saying about the LORD?",
+      "options": [
+        "The LORD is great",
+        "The LORD is good",
+        "The LORD is holy",
+        "The LORD is king"
+      ],
+      "correct": 1,
+      "explanation": "כִּי טוֹב יְהוָה — for the LORD is good. This is Psalm 100's theological climax. כִּי (for/because) introduces the reason for everything the Psalm has commanded — enter, serve, come, know, give thanks. The answer to why is here: because he is good, because his steadfast love endures forever, because his faithfulness reaches to every generation."
+    },
+    {
+      "type": "vocab-special",
+      "question": "דּוֹר וָדוֹר appears at the end of Psalm 100. You know דּוֹר means generation and וָ is a form of וְ meaning and. What does דּוֹר וָדוֹר mean?",
+      "context": "The phrase repeats the same word twice with and in between — a Hebrew pattern for expressing continuity.",
+      "options": [
+        "every generation",
+        "the first generation",
+        "generation after generation, forever",
+        "two generations"
+      ],
+      "correct": 2,
+      "explanation": "דּוֹר וָדוֹר means generation after generation — the repetition expresses ongoing continuity without end. Hebrew uses this doubling pattern to convey totality or unbroken sequence. The phrase enacts what it describes — it keeps going, just as the generations keep going. You will see this pattern elsewhere: יוֹם וָלַיְלָה (day and night), שָׁנָה בְשָׁנָה (year by year)."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "אֱמוּנָה",
+      "question": "What does this word mean?",
+      "options": [
+        "steadfast love",
+        "truth, honesty",
+        "faithfulness, reliability",
+        "goodness, blessing"
+      ],
+      "correct": 2
+    },
+    {
+      "type": "vocab-special",
+      "question": "אֱמֶת, אֱמוּנָה, and אָמֵן all share the same root א-מ-נ. You have learned all three. What quality does this root express?",
+      "context": "Think about what all three words have in common.",
+      "options": [
+        "Strength and power",
+        "Firmness, reliability, being something you can count on",
+        "Holiness and separateness",
+        "Joy and celebration"
+      ],
+      "correct": 1,
+      "explanation": "The root א-מ-נ means firm, established, reliable — something you can lean on without it giving way. אֱמֶת is truth as a quality. אֱמוּנָה is faithfulness as a practice. אָמֵן is the declaration: this is firm, I stake myself on it. Three words, one root, one idea: the bedrock reliability of someone who does not change."
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 100,
+      "verseNumber": 3,
+      "hebrew": "דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים הוּא עָשָׂנוּ וְלוֹ אֲנַחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ",
+      "english": "Know that the LORD — he is God. It is he who made us, and we are his — his people and the sheep of his pasture",
+      "highlightWord": "וְצֹאן",
+      "question": "The highlighted word is וְצֹאן — וְ (and) + צֹאן (flock/sheep). What is the verse saying about the people?",
+      "options": [
+        "We are like shepherds tending his flock",
+        "We are the sheep of his pasture — his flock under his care",
+        "We are the gate through which his sheep enter",
+        "We are the pasture where his sheep feed"
+      ],
+      "correct": 1,
+      "explanation": "וְצֹאן מַרְעִיתוֹ means and the sheep of his pasture — we are his flock. The verse makes a double claim: we are his people (covenant language) and we are his sheep (shepherd language). Both say the same thing in different images: we belong to him, he is responsible for us, and he knows us. This image runs from Psalm 23 through Psalm 100 and beyond."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "english-to-hebrew",
+      "hebrew": "רֹעֶה",
+      "question": "Which word means 'shepherd, one who tends'?",
+      "options": ["צֹאן", "דּוֹר", "רֹעֶה", "טוֹב"],
+      "correct": 2
+    },
+    {
+      "type": "vocab-pattern",
+      "rootForm": "רֹעֶה",
+      "derivedForm": "רֹעִי",
+      "question": "You learned רֹעֶה means shepherd or one who tends. In Psalm 23 — your Stage 2 reading goal — the very first verse says יְהוָה רֹעִי. What does רֹעִי mean?",
+      "options": [
+        "the shepherd — referring to God in general",
+        "my shepherd — the LORD is my shepherd",
+        "a shepherd — one shepherd among many",
+        "his shepherd — the shepherd belonging to someone else"
+      ],
+      "correct": 1,
+      "explanation": "רֹעִי means my shepherd — רֹעֶה (shepherd) with the suffix יִ meaning my. יְהוָה רֹעִי — the LORD is my shepherd. That is the opening of Psalm 23, perhaps the most beloved verse in all of scripture. You now know every word of it. You will read the whole Psalm in Stage 2."
+    }
+  ]
+}

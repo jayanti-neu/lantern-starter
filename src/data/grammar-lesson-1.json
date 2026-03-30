@@ -1,0 +1,190 @@
+{
+  "id": "grammar-stage1-nouns",
+  "type": "grammar",
+  "title": "He-Words and She-Words",
+  "description": "Every Hebrew noun is either masculine or feminine. Learning to recognize gender and plural endings is one of the first and most useful reading skills you can build — and a simple tip at the end of this lesson will help you read faster from day one.",
+  "stage": 1,
+  "targetPsalm": 117,
+  "order": 7,
+  "published": true,
+
+  "concept": {
+    "plainEnglishName": "Noun gender and plural",
+    "technicalName": "Grammatical gender and number",
+    "conceptTag": "noun-gender",
+    "explanation": "In Hebrew every noun is either masculine or feminine — there is no neutral. This is not about biological sex. It is a grammatical category, like a filing system. A table is masculine. The earth is feminine. The sun is feminine. The moon is masculine. There is no logic that will explain all of this — gender must be learned word by word. But patterns help enormously, and most words follow them.\n\nThe good news: you can often recognize gender just by looking at the ending of a word.\n\nMost feminine nouns end in ה (an ah sound) or ת. So תְּהִלָּה (praise) ends in ה — feminine. אֱמוּנָה (faithfulness) ends in ה — feminine. שִׂמְחָה (joy) ends in ה — feminine. A noun without those endings is usually masculine.\n\nExceptions exist and are worth knowing. אֶרֶץ (earth) ends in ץ but is feminine. אֵם (mother) is obviously feminine even without a feminine ending. When you encounter an exception, just add it to your mental list. Do not let exceptions shake the rule — the rule still works most of the time.\n\nPlurals follow the same gender pattern. Masculine plural nouns add the ending ִים (eem sound). Feminine plural nouns add the ending וֹת (ot sound).\n\nSo: יוֹם (day, masculine) → יָמִים (days). תְּהִלָּה (praise, feminine) → תְּהִלּוֹת (praises).\n\nWhy does gender matter? Because adjectives, verbs, and pronouns all need to match the noun's gender. The good man is הָאִישׁ הַטּוֹב. The good woman is הָאִשָּׁה הַטּוֹבָה. The adjective טוֹב changes its ending ה to match the feminine noun. This agreement pattern will become natural through reading — for now, focus on recognizing masculine and feminine nouns.\n\nReading tip: when you encounter an unfamiliar word, look at its last two letters first. ִים tells you masculine plural. וֹת tells you feminine plural. ָה or ָה tells you probably feminine singular. Everything else is probably masculine singular. You can learn a great deal about a word before you know what it means.",
+    "reinforcedIn": [
+      100, 150, 23, 131, 1, 121, 130, 27, 22, 51, 46, 103, 104, 139, 18, 68, 119
+    ]
+  },
+
+  "examples": [
+    {
+      "psalmNumber": 117,
+      "verseNumber": 1,
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "english": "Praise the LORD, all nations — acclaim him, all peoples",
+      "highlightWord": "גּוֹיִם",
+      "unknownWords": [],
+      "teachingNote": "גּוֹיִם ends in ִים — the masculine plural ending. The singular is גּוֹי (nation). Adding ִים makes it nations. You can see the same ending on אֱלֹהִים — the ִים is the masculine plural marker even when the noun behaves as singular in meaning."
+    },
+    {
+      "psalmNumber": 100,
+      "verseNumber": 4,
+      "hebrew": "בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ לוֹ בָּרְכוּ שְׁמוֹ",
+      "english": "Enter his gates with thanksgiving and his courts with praise — give thanks to him, bless his name",
+      "highlightWord": "חֲצֵרֹתָיו",
+      "unknownWords": [
+        {
+          "hebrew": "תּוֹדָה",
+          "transliteration": "to-DAH",
+          "meaning": "thanksgiving, thank offering"
+        },
+        {
+          "hebrew": "הוֹדוּ",
+          "transliteration": "ho-DU",
+          "meaning": "give thanks! (a command)"
+        }
+      ],
+      "teachingNote": "חֲצֵרֹתָיו contains the feminine plural ending וֹת — חָצֵר (court, feminine) becomes חֲצֵרוֹת (courts) before the ownership ending יו attaches. Look for the וֹת inside the word — it is the signal that this was a feminine noun made plural, even though more letters have been added after it."
+    },
+    {
+      "psalmNumber": 117,
+      "verseNumber": 2,
+      "hebrew": "כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶאֱמֶת־יְהוָה לְעוֹלָם הַלְלוּיָהּ",
+      "english": "For his steadfast love is mighty over us, and the faithfulness of the LORD endures forever — Hallelujah!",
+      "highlightWord": "חַסְדּוֹ",
+      "unknownWords": [
+        {
+          "hebrew": "גָבַר",
+          "transliteration": "ga-VAR",
+          "meaning": "is mighty, prevails, is strong"
+        }
+      ],
+      "teachingNote": "חֶסֶד (steadfast love) is masculine — it has no ה or ת ending. When words refer back to חֶסֶד, they use masculine forms. The ending וֹ on חַסְדּוֹ is masculine singular — his steadfast love. The gender of the noun determines which ending is used."
+    }
+  ],
+
+  "quiz": [
+    {
+      "type": "grammar-identify",
+      "hebrew": "יָמִים",
+      "question": "This word ends in ִים. What does that ending tell you?",
+      "options": [
+        "It is a feminine singular noun",
+        "It is a masculine plural noun",
+        "It is a feminine plural noun",
+        "It is a verb in past tense"
+      ],
+      "correct": 1,
+      "explanation": "ִים is the masculine plural ending. יוֹם (day) becomes יָמִים (days). Notice the vowel inside the word shifted — that is normal when adding plural endings in Hebrew. The consonants י-מ stay the same. Whenever you see a noun ending in ִים, you are looking at a masculine plural."
+    },
+    {
+      "type": "grammar-spot",
+      "question": "Which of these words is feminine — recognizable by its ending?",
+      "hint": "Most feminine nouns end in ה (ah sound) or ת. Look at the last letter.",
+      "options": [
+        {
+          "hebrew": "יוֹם",
+          "transliteration": "yom",
+          "meaning": "day"
+        },
+        {
+          "hebrew": "מֶלֶךְ",
+          "transliteration": "melekh",
+          "meaning": "king"
+        },
+        {
+          "hebrew": "תְּהִלָּה",
+          "transliteration": "tehillah",
+          "meaning": "praise"
+        },
+        {
+          "hebrew": "עַם",
+          "transliteration": "am",
+          "meaning": "people"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "type": "grammar-identify",
+      "hebrew": "תְּהִלּוֹת",
+      "question": "This word ends in וֹת. What does that ending tell you?",
+      "options": [
+        "It is a masculine plural noun",
+        "It is a feminine singular noun",
+        "It is a feminine plural noun",
+        "It is a verb meaning to praise"
+      ],
+      "correct": 2,
+      "explanation": "וֹת is the feminine plural ending. תְּהִלָּה (praise, feminine singular) becomes תְּהִלּוֹת (praises, feminine plural). When you see וֹת at the end of a noun, you are looking at a feminine plural."
+    },
+    {
+      "type": "grammar-complete",
+      "root": "ת-ה-ל",
+      "rootMeaning": "to praise, to shine",
+      "question": "תְּהִלָּה means praise (feminine singular). What is the plural — praises?",
+      "description": "feminine plural — add the וֹת ending",
+      "options": ["תְּהִלִּים", "תְּהִלּוֹת", "תְּהִלָּה", "תְּהַלְלוּ"],
+      "correct": 1,
+      "explanation": "תְּהִלּוֹת is the regular feminine plural — תְּהִלָּה + וֹת ending. The book of Psalms in Hebrew is actually called תְּהִלִּים — an irregular masculine plural form of תְּהִלָּה. Hebrew has irregular plurals just like English does (child → children, not childs). The regular feminine plural is תְּהִלּוֹת. Both forms exist and both are correct."
+    },
+    {
+      "type": "grammar-context",
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "highlightWord": "גּוֹיִם",
+      "question": "גּוֹיִם ends in ִים. The singular is גּוֹי (nation). What does גּוֹיִם mean?",
+      "options": ["a nation", "the nation", "nations", "nationhood"],
+      "correct": 2,
+      "explanation": "גּוֹיִם means nations — גּוֹי (nation) + ִים (masculine plural). Psalm 117 commands all nations to praise — the universal scope of that command is carried by this one plural ending. One letter difference: one nation becomes all nations."
+    },
+    {
+      "type": "grammar-spot",
+      "question": "Which of these is a masculine plural?",
+      "hint": "Look at the last two letters — masculine plurals end in ִים.",
+      "options": [
+        {
+          "hebrew": "תְּהִלָּה",
+          "transliteration": "tehillah",
+          "meaning": "praise (singular)"
+        },
+        {
+          "hebrew": "אֱמוּנָה",
+          "transliteration": "emunah",
+          "meaning": "faithfulness (singular)"
+        },
+        {
+          "hebrew": "חֲצֵרוֹת",
+          "transliteration": "khatsrot",
+          "meaning": "courts (plural)"
+        },
+        {
+          "hebrew": "גּוֹיִם",
+          "transliteration": "goyim",
+          "meaning": "nations (plural)"
+        }
+      ],
+      "correct": 3
+    },
+    {
+      "type": "grammar-complete",
+      "root": "י-ו-מ",
+      "rootMeaning": "day",
+      "question": "יוֹם means day (masculine singular). What is the plural — days?",
+      "description": "masculine plural — the vowels shift and ִים is added",
+      "options": ["יוֹמוֹת", "יוֹמִים", "יָמִים", "יוֹמָה"],
+      "correct": 2,
+      "explanation": "יָמִים is the plural of יוֹם — the vowel shifted from יוֹ to יָ and ִים was added. This vowel shift when adding plural endings is common in Hebrew and is not something to memorize rule by rule. You will develop an eye for it through reading. The consonants י and מ are always there — the vowels around them adjust."
+    },
+    {
+      "type": "vocab-freetext",
+      "direction": "hebrew-to-english",
+      "hebrew": "יָמִים",
+      "question": "You know יוֹם means day. What does יָמִים mean? Type your answer.",
+      "acceptedAnswers": ["days", "many days", "the days"],
+      "hint": "Look at the ending — ִים tells you the number.",
+      "explanation": "יָמִים means days — the masculine plural of יוֹם. The reading tip works: look at the last two letters first. ִים → masculine plural. Then find the root you recognize: יוֹם (day). Put them together: days. You did not need to have seen this specific word before — the ending told you."
+    }
+  ]
+}

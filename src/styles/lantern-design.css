@@ -1,0 +1,509 @@
+/* ============================================
+     LANTERN DESIGN SYSTEM
+     lantern-design.css
+     ============================================ */
+
+:root {
+  /* --- Color Tokens --- */
+
+  /* Surface */
+  --color-bg: #faf7f2; /* warm off-white — main background */
+  --color-surface: #f5f0e8; /* slightly darker — cards, panels */
+  --color-surface-2: #ede5d8; /* deeper — hover states, dividers */
+  --color-border: #ddd5c4; /* subtle borders */
+  --color-border-strong: #c4b89a; /* stronger borders, separators */
+
+  /* Text */
+  --color-text: #2c2416; /* near-black warm — primary text */
+  --color-text-muted: #7a6e5f; /* medium brown — secondary text */
+  --color-text-faint: #b0a494; /* light — placeholders, hints */
+
+  /* Accent — warm gold */
+  --color-accent: #c4922a; /* primary gold */
+  --color-accent-soft: #f0d9a0; /* light gold — backgrounds, highlights */
+  --color-accent-deep: #9a6f1a; /* deep gold — hover, active */
+
+  /* Semantic */
+  --color-success: #4a7c59; /* muted green */
+  --color-success-soft: #d4edda;
+  --color-error: #9b3a2e; /* muted red */
+  --color-error-soft: #f5d5d0;
+  --color-locked: #b0a494; /* same as faint — locked state */
+  --color-locked-bg: #ede5d8;
+
+  /* Hebrew highlight */
+  --color-hebrew-highlight: #f0d9a0; /* gold tint — highlighted word in grammar */
+
+  /* --- Typography --- */
+  --font-hebrew: "Frank Ruhl Libre", Georgia, serif;
+  --font-ui: "Inter", system-ui, sans-serif;
+
+  /* Hebrew sizes */
+  --text-hebrew-word: 3rem; /* 48px — single word on word screen */
+  --text-hebrew-verse: 1.5rem; /* 24px — full verse in reader */
+  --text-hebrew-tile: 1.125rem; /* 18px — word tile in reader */
+  --text-hebrew-inline: 1rem; /* 16px — inline in grammar lesson */
+
+  /* UI sizes */
+  --text-xs: 0.75rem; /* 12px */
+  --text-sm: 0.875rem; /* 14px */
+  --text-base: 1rem; /* 16px */
+  --text-lg: 1.125rem; /* 18px */
+  --text-xl: 1.25rem; /* 20px */
+  --text-2xl: 1.5rem; /* 24px */
+  --text-3xl: 1.875rem; /* 30px */
+
+  /* --- Spacing --- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* --- Radius --- */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* --- Shadows --- */
+  --shadow-sm: 0 1px 3px rgba(44, 36, 22, 0.08);
+  --shadow-md: 0 4px 12px rgba(44, 36, 22, 0.1);
+  --shadow-lg: 0 8px 24px rgba(44, 36, 22, 0.12);
+
+  /* --- Transitions --- */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+}
+
+/* ============================================
+     BASE RESET
+     ============================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hebrew text — always RTL */
+.hebrew {
+  font-family: var(--font-hebrew);
+  direction: rtl;
+  unicode-bidi: embed;
+}
+.hebrew[lang] {
+  font-language-override: normal;
+}
+
+/* ============================================
+     PREVIEW PAGE STYLES (not part of the system)
+     ============================================ */
+.preview-body {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.section {
+  margin-bottom: 3rem;
+}
+.section-title {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+.row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* ============================================
+     COMPONENT CLASSES
+     These are what the learner uses to build the app
+     ============================================ */
+
+/* --- Buttons --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1;
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-full);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.btn:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+.btn-primary {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent);
+}
+.btn-primary:hover {
+  background: var(--color-accent-deep);
+  border-color: var(--color-accent-deep);
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+.btn-secondary:hover {
+  background: var(--color-accent-soft);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--color-text-muted);
+  border-color: transparent;
+}
+.btn-ghost:hover {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+}
+.btn-sm {
+  font-size: var(--text-sm);
+  padding: var(--space-2) var(--space-4);
+}
+.btn-lg {
+  font-size: var(--text-lg);
+  padding: var(--space-4) var(--space-8);
+}
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* --- Cards --- */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+.card-elevated {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-md);
+}
+.card-interactive {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.card-interactive:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+.card-interactive:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* --- Badges --- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.badge-vocab {
+  background: #e8f0e8;
+  color: #3a6b3a;
+}
+.badge-grammar {
+  background: #e8e8f0;
+  color: #3a3a6b;
+}
+.badge-psalm {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-deep);
+}
+.badge-locked {
+  background: var(--color-locked-bg);
+  color: var(--color-locked);
+}
+.badge-complete {
+  background: var(--color-success-soft);
+  color: var(--color-success);
+}
+
+/* --- Progress Bar --- */
+.progress-track {
+  width: 100%;
+  height: 8px;
+  background: var(--color-surface-2);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--color-accent);
+  border-radius: var(--radius-full);
+  transition: width var(--transition-slow);
+}
+.progress-fill-success {
+  background: var(--color-success);
+}
+
+/* --- Input --- */
+.input {
+  width: 100%;
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  transition: border-color var(--transition-fast);
+  outline: none;
+}
+.input::placeholder {
+  color: var(--color-text-faint);
+}
+.input:focus {
+  border-color: var(--color-accent);
+}
+.input-correct {
+  border-color: var(--color-success);
+  background: var(--color-success-soft);
+}
+.input-incorrect {
+  border-color: var(--color-error);
+  background: var(--color-error-soft);
+}
+
+/* --- Syllable Tiles --- */
+.syllable-row {
+  display: flex;
+  flex-direction: row-reverse; /* RTL — stressed syllable pattern */
+  gap: var(--space-2);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.syllable-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  min-width: 2rem;
+}
+.syllable-tile-stressed {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  color: var(--color-accent-deep);
+  font-weight: 700;
+}
+
+/* --- Word Tile (Psalm Reader) --- */
+.word-tile {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  min-width: 3rem;
+}
+.word-tile:hover {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+.word-tile:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+.word-tile .hebrew {
+  font-size: var(--text-hebrew-tile);
+}
+.word-tile .translit {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* --- Lesson State tiles (Home screen) --- */
+.lesson-tile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  transition: all var(--transition-fast);
+}
+.lesson-tile-unlocked {
+  cursor: pointer;
+  border-color: var(--color-border);
+}
+.lesson-tile-unlocked:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-sm);
+}
+.lesson-tile-locked {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.lesson-tile-complete {
+  border-color: var(--color-success);
+  background: var(--color-success-soft);
+}
+
+/* --- Feedback states --- */
+.feedback-correct {
+  background: var(--color-success-soft);
+  border: 2px solid var(--color-success);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  color: var(--color-success);
+  font-weight: 600;
+}
+.feedback-incorrect {
+  background: var(--color-error-soft);
+  border: 2px solid var(--color-error);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+/* --- Nav Bar --- */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-6);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nav-logo {
+  font-family: var(--font-hebrew);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+/* ============================================
+     PREVIEW COMPONENTS (visual showcase only)
+     ============================================ */
+.swatch-row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.swatch {
+  width: 80px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: flex-end;
+  padding: 4px 6px;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.type-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Quiz option */
+.quiz-option {
+  width: 100%;
+  text-align: left;
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: var(--text-base);
+  font-family: var(--font-ui);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  color: var(--color-text);
+}
+.quiz-option:hover {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+.quiz-option-correct {
+  border-color: var(--color-success);
+  background: var(--color-success-soft);
+  color: var(--color-success);
+  font-weight: 600;
+}
+.quiz-option-incorrect {
+  border-color: var(--color-error);
+  background: var(--color-error-soft);
+  color: var(--color-error);
+}

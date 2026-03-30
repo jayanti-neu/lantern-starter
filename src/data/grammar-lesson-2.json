@@ -1,0 +1,201 @@
+{
+  "id": "grammar-stage1-article",
+  "type": "grammar",
+  "title": "The Word 'The' and Attached Prepositions",
+  "description": "Hebrew does not use separate words for the, a, his, or my — it marks all of this directly on the noun itself through prefixes and suffixes. This lesson shows you how to spot them and what happens when they combine.",
+  "stage": 1,
+  "targetPsalm": 117,
+  "order": 8,
+  "published": true,
+
+  "concept": {
+    "plainEnglishName": "The word 'the' and attached small words",
+    "technicalName": "Definite article and inseparable prepositions",
+    "conceptTag": "definite-article",
+    "explanation": "Here is the most important thing to understand about Hebrew definiteness: English uses separate floating words — the, a, his, my, your. Hebrew does not. Instead, all of this information is marked directly on the noun itself, attached as prefixes or suffixes. There is no separate word floating in front.\n\nThe definite article — the equivalent of the — is the prefix הַ. It attaches directly to the front of the noun.\n\nמֶלֶךְ means a king or simply king. הַמֶּלֶךְ means the king. שֵׁם means a name. הַשֵּׁם means the name.\n\nThe prefix is usually הַ, but before certain letters it becomes הָ or הֶ — the vowel adjusts to fit comfortably with what follows. The meaning is always the — only the vowel under the ה changes.\n\nNow here is where it gets interesting. You already learned that בְּ (in/with), לְ (to/for), and כְּ (like/as) attach as prefixes. When these prefixes are added to a word that already has the definite article הַ, the ה is absorbed into the prefix — it disappears, but it leaves its vowel behind.\n\nThink of it this way: the ה drops out, and the prefix swells to fill the space. בְּ becomes בַּ. לְ becomes לַ. כְּ becomes כַּ.\n\n| Without article | With article (הַ) | Prefix + article |\n|---|---|---|\n| בְּשַׁעַר — in a gate | הַשַּׁעַר — the gate | בַּשַּׁעַר — in the gate |\n| לְמֶלֶךְ — to a king | הַמֶּלֶךְ — the king | לַמֶּלֶךְ — to the king |\n| כְּאִישׁ — like a man | הָאִישׁ — the man | כָּאִישׁ — like the man |\n\nThe ה is gone but the definiteness is preserved. בַּ always means in the. לַ always means to the. כַּ always means like the.\n\nOne more thing worth knowing now: ownership suffixes — endings like וֹ (his), יִ (my), and ךָ (your) — are another way Hebrew marks definiteness directly on a noun. When a noun has a possessive suffix attached, the definite article is not also used. The suffix alone makes the noun definite. You will learn these suffixes fully in Stage 3 — but you have already seen them in חַסְדּוֹ (his steadfast love) and שְׁעָרָיו (his gates).\n\nWhy does all of this matter? Because in the Psalms the difference between a king and the king, between a shepherd and my shepherd, carries enormous meaning. Recognizing how Hebrew marks definiteness tells you whether something specific and known is being referred to — or a general category.",
+    "reinforcedIn": [
+      100, 150, 23, 131, 1, 121, 130, 27, 22, 51, 46, 103, 104, 139, 18, 68, 119
+    ]
+  },
+
+  "examples": [
+    {
+      "psalmNumber": 117,
+      "verseNumber": 1,
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "english": "Praise the LORD, all nations — acclaim him, all peoples",
+      "highlightWord": "הָאֻמִּים",
+      "unknownWords": [
+        {
+          "hebrew": "אֻמִּים",
+          "transliteration": "u-MEEM",
+          "meaning": "peoples, nations"
+        },
+        {
+          "hebrew": "שַׁבְּחוּהוּ",
+          "transliteration": "shab-be-KHU-hu",
+          "meaning": "acclaim him, praise him"
+        }
+      ],
+      "teachingNote": "הָאֻמִּים = הַ (the) + אֻמִּים (peoples). Before the letter א, the article becomes הָ instead of הַ — the vowel adjusts. So הָאֻמִּים means the peoples. Compare: כָּל־גּוֹיִם (all nations, no article — indefinite) and כָּל־הָאֻמִּים (all the peoples, with article — definite). The Psalm uses both in the same verse — the article adds specificity to the second phrase."
+    },
+    {
+      "psalmNumber": 100,
+      "verseNumber": 4,
+      "hebrew": "בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ לוֹ בָּרְכוּ שְׁמוֹ",
+      "english": "Enter his gates with thanksgiving and his courts with praise — give thanks to him, bless his name",
+      "highlightWord": "בְּתוֹדָה",
+      "unknownWords": [
+        {
+          "hebrew": "תּוֹדָה",
+          "transliteration": "to-DAH",
+          "meaning": "thanksgiving, thank offering"
+        },
+        {
+          "hebrew": "בֹּאוּ",
+          "transliteration": "bo-U",
+          "meaning": "come! enter! (a command to a group)"
+        },
+        {
+          "hebrew": "הוֹדוּ",
+          "transliteration": "ho-DU",
+          "meaning": "give thanks! (a command)"
+        }
+      ],
+      "teachingNote": "בְּתוֹדָה = בְּ (with) + תּוֹדָה (thanksgiving). No definite article here — with thanksgiving, not with the thanksgiving. The Psalm is describing a posture and quality of approach, not a specific ceremony. Compare בִּתְהִלָּה in the same verse — same pattern: בְּ + תְּהִלָּה = with praise. Both are indefinite — the prefix alone, no article absorbed."
+    },
+    {
+      "psalmNumber": 100,
+      "verseNumber": 3,
+      "hebrew": "דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים הוּא עָשָׂנוּ וְלוֹ אֲנַחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ",
+      "english": "Know that the LORD — he is God. It is he who made us, and we are his — his people and the sheep of his pasture",
+      "highlightWord": "עַמּוֹ",
+      "unknownWords": [
+        {
+          "hebrew": "דְּעוּ",
+          "transliteration": "de-U",
+          "meaning": "know! (a command to a group)"
+        },
+        {
+          "hebrew": "הוּא",
+          "transliteration": "hu",
+          "meaning": "he, it"
+        },
+        {
+          "hebrew": "עָשָׂנוּ",
+          "transliteration": "a-SA-nu",
+          "meaning": "he made us"
+        },
+        {
+          "hebrew": "מַרְעִיתוֹ",
+          "transliteration": "mar-ee-TO",
+          "meaning": "his pasture"
+        }
+      ],
+      "teachingNote": "עַמּוֹ = עַם (people) + וֹ (his) — his people. This is a possessive suffix, not the definite article. When ownership is shown through a suffix, the definite article הַ is not also used — the suffix alone makes the noun definite. So עַמּוֹ means his people specifically — not a people, not the people in general, but the particular people belonging to him."
+    }
+  ],
+
+  "quiz": [
+    {
+      "type": "grammar-identify",
+      "hebrew": "הַמֶּלֶךְ",
+      "question": "What does the הַ prefix add to מֶלֶךְ (king)?",
+      "options": [
+        "It makes the word plural — the kings",
+        "It means and — and the king",
+        "It means the — the king",
+        "It makes the word feminine — the queen"
+      ],
+      "correct": 2,
+      "explanation": "הַ is the definite article — it means the. הַמֶּלֶךְ means the king. Without it, מֶלֶךְ means a king or simply king. The הַ prefix attaches directly to the noun and changes it from indefinite to definite. Hebrew marks the directly on the word — there is no separate floating word."
+    },
+    {
+      "type": "grammar-complete",
+      "root": "ש-ע-ר",
+      "rootMeaning": "gate",
+      "question": "שַׁעַר means gate. How do you say the gate?",
+      "description": "attach the definite article הַ as a prefix",
+      "options": ["שַׁעַר הַ", "הָשַׁעַר", "הַשַּׁעַר", "שַׁעַר וְ"],
+      "correct": 2,
+      "explanation": "הַשַּׁעַר means the gate — הַ attaches to the front of שַׁעַר. Notice the first consonant of the noun doubles slightly — שׁ gains a dot inside it (called a dagesh). This doubling happens regularly when the definite article is added. The root is unchanged — just the consonant is reinforced."
+    },
+    {
+      "type": "grammar-context",
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "highlightWord": "הָאֻמִּים",
+      "question": "The highlighted word הָאֻמִּים has הָ attached. אֻמִּים means peoples. Why is the article הָ here instead of הַ?",
+      "options": [
+        "Because the word is plural — the article changes for plurals",
+        "Because הָ means some and הַ means the",
+        "Because the vowel adjusts before certain letters — the meaning is still the",
+        "Because הָ is the feminine form of the article"
+      ],
+      "correct": 2,
+      "explanation": "The definite article is usually הַ but adjusts its vowel before certain letters — here it becomes הָ before א. The meaning is always the — only the vowel changes to fit comfortably with what follows. הָאֻמִּים means the peoples. The rule: when you see הַ or הָ or הֶ at the start of a word, it means the."
+    },
+    {
+      "type": "grammar-spot",
+      "question": "Which of these means in the gate — with the definite article absorbed into the prefix?",
+      "hint": "When בְּ absorbs the הַ, it becomes בַּ. The ה drops but its vowel stays inside the prefix.",
+      "options": [
+        {
+          "hebrew": "בְּשַׁעַר",
+          "transliteration": "be-SHA-ar",
+          "meaning": "in a gate"
+        },
+        {
+          "hebrew": "לְשַׁעַר",
+          "transliteration": "le-SHA-ar",
+          "meaning": "to a gate"
+        },
+        {
+          "hebrew": "בַּשַּׁעַר",
+          "transliteration": "ba-SHA-ar",
+          "meaning": "in the gate"
+        },
+        {
+          "hebrew": "הַשַּׁעַר",
+          "transliteration": "ha-SHA-ar",
+          "meaning": "the gate"
+        }
+      ],
+      "correct": 2
+    },
+    {
+      "type": "grammar-identify",
+      "hebrew": "לַמֶּלֶךְ",
+      "question": "לְ (to/for) has been added to הַמֶּלֶךְ (the king). The ה was absorbed. What does לַמֶּלֶךְ mean?",
+      "options": ["to a king", "from the king", "to the king", "like the king"],
+      "correct": 2,
+      "explanation": "לַמֶּלֶךְ means to the king — לְ (to/for) absorbed the הַ and became לַ. The definiteness is preserved even though the ה disappeared. The pattern: לְ + הַ → לַ. בְּ + הַ → בַּ. כְּ + הַ → כַּ. Same transformation every time — the prefix swells, the ה drops, the meaning stays definite."
+    },
+    {
+      "type": "grammar-context",
+      "hebrew": "בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ לוֹ בָּרְכוּ שְׁמוֹ",
+      "highlightWord": "בְּתוֹדָה",
+      "question": "בְּתוֹדָה = בְּ + תּוֹדָה (thanksgiving). There is no definite article. What does this tell you?",
+      "options": [
+        "It means with the thanksgiving — a specific ceremony",
+        "It means with thanksgiving — the quality and posture, not a specific act",
+        "It means with his thanksgiving — belonging to God",
+        "It means for thanksgiving — stating the purpose of entering"
+      ],
+      "correct": 1,
+      "explanation": "Without the definite article, תּוֹדָה is indefinite — with thanksgiving, not with the thanksgiving. The Psalm is calling for a posture of gratitude, not specifying a particular ceremony. If it read בַּתּוֹדָה (בְּ + הַ absorbed), it would mean with the thanksgiving — a specific definite act. The presence or absence of the article carries real meaning."
+    },
+    {
+      "type": "grammar-identify",
+      "hebrew": "עַמּוֹ",
+      "question": "עַמּוֹ means his people — עַם (people) + וֹ (his). There is no definite article הַ. Why not?",
+      "options": [
+        "Because עַם is indefinite — a people, not the people",
+        "Because possessive suffixes like וֹ already make the noun definite — הַ is not needed",
+        "Because הַ cannot be added to words ending in מ",
+        "Because עַמּוֹ is a verb, not a noun"
+      ],
+      "correct": 1,
+      "explanation": "When a possessive suffix is attached — וֹ (his), יִ (my), ךָ (your) — the noun is already definite. Hebrew does not also add הַ. The suffix does the definiteness work on its own. So עַמּוֹ means his people specifically — not a people, not the people in general, but the particular people belonging to him. You will learn all the possessive suffixes in Stage 3."
+    }
+  ]
+}

@@ -1,0 +1,1029 @@
+{
+  "id": "psalm-100",
+  "type": "psalm",
+  "psalmNumber": 100,
+  "title": "A Psalm of Thanksgiving",
+  "stage": 1,
+  "order": 11,
+  "published": true,
+  "description": "Five verses. Every line a command — shout, serve, come, know, enter, give thanks, bless. Psalm 100 is the Psalter's great summons to worship. You have learned every word in it. Now read it as it was meant to be read: aloud, together, at full volume.",
+  "note": "The Hebrew title is מִזְמוֹר לְתוֹדָה — a psalm for the thank offering. It may have been sung by worshippers as they brought offerings to the Temple. The structure is unusually tight: two stanzas of nearly identical shape, each opening with commands, each closing with a reason. Watch for the shift at verse 3 — the commands pause and the Psalm explains itself.",
+
+  "verses": [
+    {
+      "verseNumber": 1,
+      "hebrew": "הָרִיעוּ לַיהוָה כָּל־הָאָרֶץ",
+      "english": "Shout joyfully to the LORD, all the earth",
+      "words": [
+        {
+          "hebrew": "הָרִיעוּ",
+          "transliteration": "ha-ri-U",
+          "meaning": "shout joyfully! raise a shout! (command to a group)",
+          "syllables": [
+            { "text": "ha", "stressed": false },
+            { "text": "ri", "stressed": false },
+            { "text": "U", "stressed": true }
+          ],
+          "root": "ר-ו-ע",
+          "rootMeaning": "to shout, to raise a cry — of alarm or of joy",
+          "rootFamily": [
+            {
+              "hebrew": "תְּרוּעָה",
+              "transliteration": "te-ru-AH",
+              "meaning": "a shout, a blast — war cry or joyful cry"
+            },
+            {
+              "hebrew": "רִנָּה",
+              "transliteration": "ri-NAH",
+              "meaning": "a ringing cry of joy"
+            }
+          ],
+          "grammarNote": "The הָ prefix marks this as a Hiphil verb — a causative form you will learn in Stage 5. For now: this is a command to a group, and it opens the Psalm at full volume.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "הָרִיעוּ is the same word used for troops charging into battle — that intensity is not softened here. Praise this loud is the point."
+            }
+          ]
+        },
+        {
+          "hebrew": "לַיהוָה",
+          "transliteration": "la-do-NAI",
+          "meaning": "to the LORD",
+          "syllables": [
+            { "text": "la", "stressed": false },
+            { "text": "do", "stressed": false },
+            { "text": "NAI", "stressed": true }
+          ],
+          "root": "ה-ו-ה",
+          "rootMeaning": "to be — the self-existent one",
+          "rootFamily": [
+            {
+              "hebrew": "יָהּ",
+              "transliteration": "YAH",
+              "meaning": "short form of the divine name"
+            }
+          ],
+          "grammarNote": "לְ (to) + יְהוָה — the definite article absorbed into the prefix, giving לַ. See Grammar Lesson 2.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "כָּל",
+          "transliteration": "kol",
+          "meaning": "all, every",
+          "syllables": [{ "text": "KOL", "stressed": true }],
+          "root": "כ-ל-ל",
+          "rootMeaning": "to include everything, to complete",
+          "rootFamily": [
+            {
+              "hebrew": "כֹּל",
+              "transliteration": "kol",
+              "meaning": "all, everything"
+            }
+          ],
+          "grammarNote": "Bound to הָאָרֶץ by a maqqef — כָּל־הָאָרֶץ is all the earth as a single unit.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "הָאָרֶץ",
+          "transliteration": "ha-A-rets",
+          "meaning": "the earth",
+          "syllables": [
+            { "text": "ha", "stressed": false },
+            { "text": "A", "stressed": true },
+            { "text": "rets", "stressed": false }
+          ],
+          "root": "א-ר-צ",
+          "rootMeaning": "earth, land, ground",
+          "rootFamily": [
+            {
+              "hebrew": "אֶרֶץ",
+              "transliteration": "E-rets",
+              "meaning": "earth, land (base form)"
+            }
+          ],
+          "grammarNote": "הַ (the) + אֶרֶץ — before the guttural א the article becomes הָ. You learned both the word and this vowel pattern in earlier lessons.",
+          "conceptTag": "definite-article",
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "Psalm 117 summoned the nations. Here it is the earth itself — every living thing, every land, every people. The scope only expands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "hebrew": "עִבְדוּ אֶת־יְהוָה בְּשִׂמְחָה בֹּאוּ לְפָנָיו בִּרְנָנָה",
+      "english": "Serve the LORD with joy — come before him with a joyful shout",
+      "words": [
+        {
+          "hebrew": "עִבְדוּ",
+          "transliteration": "iv-DU",
+          "meaning": "serve! worship! (command to a group)",
+          "syllables": [
+            { "text": "iv", "stressed": false },
+            { "text": "DU", "stressed": true }
+          ],
+          "root": "ע-ב-ד",
+          "rootMeaning": "to serve, to work, to worship",
+          "rootFamily": [
+            {
+              "hebrew": "עָבַד",
+              "transliteration": "a-VAD",
+              "meaning": "to serve (base form)"
+            },
+            {
+              "hebrew": "עֶבֶד",
+              "transliteration": "E-ved",
+              "meaning": "servant, slave"
+            },
+            {
+              "hebrew": "עֲבוֹדָה",
+              "transliteration": "a-vo-DAH",
+              "meaning": "service, work, worship"
+            }
+          ],
+          "grammarNote": "Command form directed at a group — the וּ ending marks plural imperative. You learned the base form עָבַד in Vocab Lesson 4a.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "עִבְדוּ stands alone at the head of the verse. Before joy, before shouting, before entering — there is the act of service. Everything else describes how. This word says what."
+            }
+          ]
+        },
+        {
+          "hebrew": "אֶת",
+          "transliteration": "et",
+          "meaning": "direct object marker — untranslated",
+          "syllables": [{ "text": "et", "stressed": false }],
+          "root": "א-ת",
+          "rootMeaning": "direct object marker",
+          "rootFamily": [],
+          "grammarNote": "Marks יְהוָה as the direct object of עִבְדוּ. See Grammar Lesson 3.",
+          "conceptTag": "direct-object-marker",
+          "commentary": []
+        },
+        {
+          "hebrew": "יְהוָה",
+          "transliteration": "Adonai",
+          "meaning": "the LORD",
+          "syllables": [
+            { "text": "a", "stressed": false },
+            { "text": "do", "stressed": false },
+            { "text": "NAI", "stressed": true }
+          ],
+          "root": "ה-ו-ה",
+          "rootMeaning": "to be — the self-existent one",
+          "rootFamily": [
+            {
+              "hebrew": "יָהּ",
+              "transliteration": "YAH",
+              "meaning": "short form of the divine name"
+            }
+          ],
+          "grammarNote": "Always read as Adonai. Direct object of עִבְדוּ, marked by the preceding אֶת.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "בְּשִׂמְחָה",
+          "transliteration": "be-sim-KHAH",
+          "meaning": "with joy",
+          "syllables": [
+            { "text": "be", "stressed": false },
+            { "text": "sim", "stressed": false },
+            { "text": "KHAH", "stressed": true }
+          ],
+          "root": "ש-מ-ח",
+          "rootMeaning": "to rejoice, to be glad",
+          "rootFamily": [
+            {
+              "hebrew": "שִׂמְחָה",
+              "transliteration": "sim-KHAH",
+              "meaning": "joy, gladness (base form)"
+            },
+            {
+              "hebrew": "שָׂמַח",
+              "transliteration": "sa-MAKH",
+              "meaning": "he rejoiced"
+            }
+          ],
+          "grammarNote": "בְּ (with) + שִׂמְחָה (joy). No article — with joy as a quality, not a specific act. You learned this word in Vocab Lesson 4a.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "בֹּאוּ",
+          "transliteration": "bo-U",
+          "meaning": "come! enter! (command to a group)",
+          "syllables": [
+            { "text": "bo", "stressed": false },
+            { "text": "U", "stressed": true }
+          ],
+          "root": "ב-ו-א",
+          "rootMeaning": "to come, to enter, to arrive",
+          "rootFamily": [
+            { "hebrew": "בָּא", "transliteration": "BA", "meaning": "he came" },
+            {
+              "hebrew": "מָבוֹא",
+              "transliteration": "ma-VO",
+              "meaning": "entrance"
+            }
+          ],
+          "grammarNote": "Command to a group — plural imperative. The middle root letter ו drops out in this form; you will learn weak roots in Stage 2.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "לְפָנָיו",
+          "transliteration": "le-fa-NAV",
+          "meaning": "before him, into his presence",
+          "syllables": [
+            { "text": "le", "stressed": false },
+            { "text": "fa", "stressed": false },
+            { "text": "NAV", "stressed": true }
+          ],
+          "root": "פ-נ-ה",
+          "rootMeaning": "face, presence, front",
+          "rootFamily": [
+            {
+              "hebrew": "פָּנִים",
+              "transliteration": "pa-NIM",
+              "meaning": "face, presence (always plural in form)"
+            },
+            {
+              "hebrew": "לִפְנֵי",
+              "transliteration": "lif-NEI",
+              "meaning": "before, in front of"
+            }
+          ],
+          "grammarNote": "לְ (before) + פָּנִים (face/presence) + וֹ (his) — into his presence. Hebrew uses face to express presence. You will learn possessive suffixes on nouns in Stage 3.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": []
+        },
+        {
+          "hebrew": "בִּרְנָנָה",
+          "transliteration": "bir-na-NAH",
+          "meaning": "with a joyful shout, with a ringing cry",
+          "syllables": [
+            { "text": "bir", "stressed": false },
+            { "text": "na", "stressed": false },
+            { "text": "NAH", "stressed": true }
+          ],
+          "root": "ר-נ-נ",
+          "rootMeaning": "to shout aloud, to ring out with joy",
+          "rootFamily": [
+            {
+              "hebrew": "רִנָּה",
+              "transliteration": "ri-NAH",
+              "meaning": "joyful shout, ringing cry (base form)"
+            },
+            {
+              "hebrew": "רָנַן",
+              "transliteration": "ra-NAN",
+              "meaning": "to shout for joy"
+            }
+          ],
+          "grammarNote": "בְּ (with) + רִנָּנָה. You learned רִנָּה in Vocab Lesson 4a.",
+          "conceptTag": "attached-preposition",
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "בְּשִׂמְחָה and בִּרְנָנָה are not two separate things — they are the inner reality and its outward sound. Joy that stays silent is not what the Psalm is asking for."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "hebrew": "דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים הוּא עָשָׂנוּ וְלוֹ אֲנַחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ",
+      "english": "Know that the LORD — he is God. It is he who made us, and we are his — his people and the sheep of his pasture",
+      "words": [
+        {
+          "hebrew": "דְּעוּ",
+          "transliteration": "de-U",
+          "meaning": "know! (command to a group)",
+          "syllables": [
+            { "text": "de", "stressed": false },
+            { "text": "U", "stressed": true }
+          ],
+          "root": "י-ד-ע",
+          "rootMeaning": "to know, to perceive, to understand",
+          "rootFamily": [
+            {
+              "hebrew": "דַּעַת",
+              "transliteration": "DA-at",
+              "meaning": "knowledge, understanding"
+            },
+            {
+              "hebrew": "יָדַע",
+              "transliteration": "ya-DA",
+              "meaning": "he knew"
+            }
+          ],
+          "grammarNote": "The commands shift here — from what to do, to what to know. After shout, serve, come, the Psalm stops and says: understand this first. דְּעוּ is still an imperative, but it turns inward.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "Worship built on knowledge is different from worship built on feeling alone. Verse 3 gives the foundation that makes all the commands of verses 1 and 2 make sense."
+            }
+          ]
+        },
+        {
+          "hebrew": "כִּי",
+          "transliteration": "ki",
+          "meaning": "that — introducing what is to be known",
+          "syllables": [{ "text": "KI", "stressed": true }],
+          "root": "כ-י",
+          "rootMeaning": "connective particle — for, because, that, indeed",
+          "rootFamily": [],
+          "grammarNote": "Here כִּי introduces what is to be known — know that the LORD is God. In Psalm 117:2 it meant for/because. Same word, different function. Both uses were covered in Vocab Lesson 3b.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "יְהוָה",
+          "transliteration": "Adonai",
+          "meaning": "the LORD",
+          "syllables": [
+            { "text": "a", "stressed": false },
+            { "text": "do", "stressed": false },
+            { "text": "NAI", "stressed": true }
+          ],
+          "root": "ה-ו-ה",
+          "rootMeaning": "to be — the self-existent one",
+          "rootFamily": [
+            {
+              "hebrew": "יָהּ",
+              "transliteration": "YAH",
+              "meaning": "short form of the divine name"
+            }
+          ],
+          "grammarNote": "Subject of the clause introduced by כִּי.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "הוּא",
+          "transliteration": "hu",
+          "meaning": "he — he is",
+          "syllables": [{ "text": "HU", "stressed": true }],
+          "root": "ה-ו-א",
+          "rootMeaning": "third person masculine pronoun — he, it",
+          "rootFamily": [
+            {
+              "hebrew": "הִיא",
+              "transliteration": "hi",
+              "meaning": "she (feminine)"
+            },
+            {
+              "hebrew": "הֵם",
+              "transliteration": "hem",
+              "meaning": "they (masculine plural)"
+            }
+          ],
+          "grammarNote": "Hebrew has no separate word for is. The pronoun הוּא does that work — יְהוָה הוּא אֱלֹהִים means the LORD, he is God. It appears twice in this verse for emphasis.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "אֱלֹהִים",
+          "transliteration": "Elohim",
+          "meaning": "God",
+          "syllables": [
+            { "text": "e", "stressed": false },
+            { "text": "lo", "stressed": false },
+            { "text": "HEEM", "stressed": true }
+          ],
+          "root": "א-ל-ה",
+          "rootMeaning": "divine power, deity",
+          "rootFamily": [
+            {
+              "hebrew": "אֵל",
+              "transliteration": "EL",
+              "meaning": "God, the Mighty One"
+            },
+            {
+              "hebrew": "אֱלֹהַּ",
+              "transliteration": "e-LO-ah",
+              "meaning": "God (singular poetic form)"
+            }
+          ],
+          "grammarNote": "Plural in form but singular in meaning when referring to the God of Israel — you learned this in Vocab Lesson 1. Here it is the predicate: the LORD is God.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "הוּא",
+          "transliteration": "hu",
+          "meaning": "it is he who",
+          "syllables": [{ "text": "HU", "stressed": true }],
+          "root": "ה-ו-א",
+          "rootMeaning": "third person masculine pronoun",
+          "rootFamily": [],
+          "grammarNote": "Second הוּא — fronted for emphasis. It is he who made us, not we ourselves. The most important word comes first. You will learn Hebrew word order in Stage 2.",
+          "conceptTag": "word-order",
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "הוּא עָשָׂנוּ — he made us. We did not make ourselves, we did not choose our existence. The act of worship begins with acknowledging this one fact."
+            }
+          ]
+        },
+        {
+          "hebrew": "עָשָׂנוּ",
+          "transliteration": "a-SA-nu",
+          "meaning": "he made us",
+          "syllables": [
+            { "text": "a", "stressed": false },
+            { "text": "SA", "stressed": true },
+            { "text": "nu", "stressed": false }
+          ],
+          "root": "ע-ש-ה",
+          "rootMeaning": "to make, to do, to create",
+          "rootFamily": [
+            {
+              "hebrew": "עָשָׂה",
+              "transliteration": "a-SAH",
+              "meaning": "he made, he did (base form)"
+            },
+            {
+              "hebrew": "מַעֲשֶׂה",
+              "transliteration": "ma-a-SEH",
+              "meaning": "work, deed, creation"
+            }
+          ],
+          "grammarNote": "The suffix נוּ means us — he made us. You will learn verbs with object suffixes in Stage 3.",
+          "conceptTag": "pronominal-suffix-verb",
+          "commentary": []
+        },
+        {
+          "hebrew": "וְלוֹ",
+          "transliteration": "ve-LO",
+          "meaning": "and we are his",
+          "syllables": [
+            { "text": "ve", "stressed": false },
+            { "text": "LO", "stressed": true }
+          ],
+          "root": "ל",
+          "rootMeaning": "preposition — to, for, belonging to",
+          "rootFamily": [],
+          "grammarNote": "וְ (and) + לְ (belonging to) + וֹ (him). The clause וְלוֹ אֲנַחְנוּ means and we are his — belonging to him.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "אֲנַחְנוּ",
+          "transliteration": "a-NAKH-nu",
+          "meaning": "we",
+          "syllables": [
+            { "text": "a", "stressed": false },
+            { "text": "NAKH", "stressed": true },
+            { "text": "nu", "stressed": false }
+          ],
+          "root": "א-נ-ח",
+          "rootMeaning": "first person plural pronoun — we",
+          "rootFamily": [
+            {
+              "hebrew": "אֲנִי",
+              "transliteration": "a-NI",
+              "meaning": "I (singular)"
+            }
+          ],
+          "grammarNote": "The independent pronoun we. Subject of the verbless clause וְלוֹ אֲנַחְנוּ — and we are his. No verb needed.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "עַמּוֹ",
+          "transliteration": "am-MO",
+          "meaning": "his people",
+          "syllables": [
+            { "text": "am", "stressed": false },
+            { "text": "MO", "stressed": true }
+          ],
+          "root": "ע-מ-מ",
+          "rootMeaning": "people bound together by covenant or kinship",
+          "rootFamily": [
+            {
+              "hebrew": "עַם",
+              "transliteration": "AM",
+              "meaning": "people, nation (base form)"
+            }
+          ],
+          "grammarNote": "עַם (people) + וֹ (his). The מ doubles when the suffix attaches. You learned עַם in Vocab Lesson 1.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": []
+        },
+        {
+          "hebrew": "וְצֹאן",
+          "transliteration": "ve-TSON",
+          "meaning": "and the flock",
+          "syllables": [
+            { "text": "ve", "stressed": false },
+            { "text": "TSON", "stressed": true }
+          ],
+          "root": "צ-א-נ",
+          "rootMeaning": "flock — sheep and goats together",
+          "rootFamily": [
+            {
+              "hebrew": "צֹאן",
+              "transliteration": "TSON",
+              "meaning": "flock (base form, collective)"
+            }
+          ],
+          "grammarNote": "וְ (and) + צֹאן. A collective noun referring to the whole flock. You learned this in Vocab Lesson 4b.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "מַרְעִיתוֹ",
+          "transliteration": "mar-ee-TO",
+          "meaning": "his pasture",
+          "syllables": [
+            { "text": "mar", "stressed": false },
+            { "text": "ee", "stressed": false },
+            { "text": "TO", "stressed": true }
+          ],
+          "root": "ר-ע-ה",
+          "rootMeaning": "to tend, to graze, to shepherd",
+          "rootFamily": [
+            {
+              "hebrew": "רֹעֶה",
+              "transliteration": "ro-EH",
+              "meaning": "shepherd (base form)"
+            },
+            {
+              "hebrew": "מַרְעֶה",
+              "transliteration": "mar-EH",
+              "meaning": "pasture, grazing land"
+            }
+          ],
+          "grammarNote": "מַרְעִית (pasture) + וֹ (his). Same root as רֹעֶה (shepherd) from Vocab Lesson 4b — the prefix מַ turns a verb root into a noun of place.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "עַמּוֹ וְצֹאן מַרְעִיתוֹ — his people and the sheep of his pasture — are not two different groups. The same community described twice: once through covenant, once through the shepherd image. Together they say one thing: we belong to him completely."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "hebrew": "בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ לוֹ בָּרְכוּ שְׁמוֹ",
+      "english": "Enter his gates with thanksgiving and his courts with praise — give thanks to him, bless his name",
+      "words": [
+        {
+          "hebrew": "בֹּאוּ",
+          "transliteration": "bo-U",
+          "meaning": "come! enter! (command to a group)",
+          "syllables": [
+            { "text": "bo", "stressed": false },
+            { "text": "U", "stressed": true }
+          ],
+          "root": "ב-ו-א",
+          "rootMeaning": "to come, to enter, to arrive",
+          "rootFamily": [
+            { "hebrew": "בָּא", "transliteration": "BA", "meaning": "he came" },
+            {
+              "hebrew": "מָבוֹא",
+              "transliteration": "ma-VO",
+              "meaning": "entrance"
+            }
+          ],
+          "grammarNote": "This command appeared in verse 2 as come before him. Here it returns as enter his gates — the movement has become physical. The Psalm resumes its commands after verse 3's pause.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "שְׁעָרָיו",
+          "transliteration": "she-a-RAV",
+          "meaning": "his gates",
+          "syllables": [
+            { "text": "she", "stressed": false },
+            { "text": "a", "stressed": false },
+            { "text": "RAV", "stressed": true }
+          ],
+          "root": "ש-ע-ר",
+          "rootMeaning": "gate, threshold",
+          "rootFamily": [
+            {
+              "hebrew": "שַׁעַר",
+              "transliteration": "SHA-ar",
+              "meaning": "gate (base form)"
+            }
+          ],
+          "grammarNote": "שַׁעַר (gate) + plural + suffix יו (his) — his gates. You learned שַׁעַר in Vocab Lesson 4a. Possessive suffixes on plural nouns are taught in Stage 3.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": []
+        },
+        {
+          "hebrew": "בְּתוֹדָה",
+          "transliteration": "be-to-DAH",
+          "meaning": "with thanksgiving",
+          "syllables": [
+            { "text": "be", "stressed": false },
+            { "text": "to", "stressed": false },
+            { "text": "DAH", "stressed": true }
+          ],
+          "root": "י-ד-ה",
+          "rootMeaning": "to give thanks, to praise, to confess",
+          "rootFamily": [
+            {
+              "hebrew": "תּוֹדָה",
+              "transliteration": "to-DAH",
+              "meaning": "thanksgiving (base form)"
+            },
+            {
+              "hebrew": "הוֹדוּ",
+              "transliteration": "ho-DU",
+              "meaning": "give thanks! (command)"
+            },
+            {
+              "hebrew": "יְהוּדָה",
+              "transliteration": "ye-hu-DAH",
+              "meaning": "Judah — from the same root"
+            }
+          ],
+          "grammarNote": "בְּ (with) + תּוֹדָה. No article — with thanksgiving as a quality of approach, not a specific ceremony. The Psalm's own title uses this word: מִזְמוֹר לְתוֹדָה.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "חֲצֵרֹתָיו",
+          "transliteration": "kha-tse-ro-TAV",
+          "meaning": "his courts",
+          "syllables": [
+            { "text": "kha", "stressed": false },
+            { "text": "tse", "stressed": false },
+            { "text": "ro", "stressed": false },
+            { "text": "TAV", "stressed": true }
+          ],
+          "root": "ח-צ-ר",
+          "rootMeaning": "court, enclosure",
+          "rootFamily": [
+            {
+              "hebrew": "חָצֵר",
+              "transliteration": "kha-TSER",
+              "meaning": "court, courtyard (base form)"
+            }
+          ],
+          "grammarNote": "חָצֵר (court, feminine) + וֹת (feminine plural) + יו (his). The feminine plural וֹת is visible inside the word before the suffix attaches. You learned חָצֵר in Vocab Lesson 4a.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": []
+        },
+        {
+          "hebrew": "בִּתְהִלָּה",
+          "transliteration": "bit-hil-LAH",
+          "meaning": "with praise",
+          "syllables": [
+            { "text": "bit", "stressed": false },
+            { "text": "hil", "stressed": false },
+            { "text": "LAH", "stressed": true }
+          ],
+          "root": "ה-ל-ל",
+          "rootMeaning": "to shine, to praise loudly",
+          "rootFamily": [
+            {
+              "hebrew": "תְּהִלָּה",
+              "transliteration": "te-hil-LAH",
+              "meaning": "praise, song of praise (base form)"
+            },
+            {
+              "hebrew": "הַלְלוּ",
+              "transliteration": "hal-LU",
+              "meaning": "praise! (command)"
+            }
+          ],
+          "grammarNote": "בְּ (with) + תְּהִלָּה (praise). Parallel to בְּתוֹדָה — enter the gates with thanksgiving, stand in the courts with praise. Two words, two thresholds, two qualities of approach.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "הוֹדוּ",
+          "transliteration": "ho-DU",
+          "meaning": "give thanks! (command to a group)",
+          "syllables": [
+            { "text": "ho", "stressed": false },
+            { "text": "DU", "stressed": true }
+          ],
+          "root": "י-ד-ה",
+          "rootMeaning": "to give thanks, to praise",
+          "rootFamily": [
+            {
+              "hebrew": "תּוֹדָה",
+              "transliteration": "to-DAH",
+              "meaning": "thanksgiving"
+            },
+            {
+              "hebrew": "מוֹדֶה",
+              "transliteration": "mo-DEH",
+              "meaning": "one who gives thanks"
+            }
+          ],
+          "grammarNote": "Command to a group, from the same root as תּוֹדָה (thanksgiving) earlier in the verse. The Psalm uses the noun and then the verb from the same root in the same breath.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "לוֹ",
+          "transliteration": "lo",
+          "meaning": "to him",
+          "syllables": [{ "text": "LO", "stressed": true }],
+          "root": "ל",
+          "rootMeaning": "preposition — to, for, belonging to",
+          "rootFamily": [],
+          "grammarNote": "לְ (to) + וֹ (him). Note the spelling: לוֹ (to him) is written with ו, while לֹא (not) is written with א. Same sound, different word entirely.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "בָּרְכוּ",
+          "transliteration": "bar-KHU",
+          "meaning": "bless! (command to a group)",
+          "syllables": [
+            { "text": "bar", "stressed": false },
+            { "text": "KHU", "stressed": true }
+          ],
+          "root": "ב-ר-כ",
+          "rootMeaning": "to bless — to bestow goodness; or to praise God",
+          "rootFamily": [
+            {
+              "hebrew": "בָּרַךְ",
+              "transliteration": "ba-RAKH",
+              "meaning": "to bless (base form)"
+            },
+            {
+              "hebrew": "בְּרָכָה",
+              "transliteration": "be-ra-KHAH",
+              "meaning": "a blessing"
+            },
+            {
+              "hebrew": "בָּרוּךְ",
+              "transliteration": "ba-RUKH",
+              "meaning": "blessed"
+            }
+          ],
+          "grammarNote": "Command to a group. You learned בָּרַךְ in Vocab Lesson 2. Here humans bless God — meaning they honor and praise him.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "שְׁמוֹ",
+          "transliteration": "she-MO",
+          "meaning": "his name",
+          "syllables": [
+            { "text": "she", "stressed": false },
+            { "text": "MO", "stressed": true }
+          ],
+          "root": "ש-מ-מ",
+          "rootMeaning": "name — identity and reputation",
+          "rootFamily": [
+            {
+              "hebrew": "שֵׁם",
+              "transliteration": "SHEM",
+              "meaning": "name (base form)"
+            }
+          ],
+          "grammarNote": "שֵׁם (name) + וֹ (his). No אֶת before it — the possessive suffix already makes it definite. You learned this in Grammar Lesson 3.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "To bless the name is to bless the person — in biblical thinking the name carries the identity. Honoring the name honors the one it belongs to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "hebrew": "כִּי טוֹב יְהוָה לְעֹלָם חַסְדּוֹ וְעַד דֹּר וָדֹר אֱמוּנָתוֹ",
+      "english": "For the LORD is good — his steadfast love endures forever, his faithfulness to all generations",
+      "words": [
+        {
+          "hebrew": "כִּי",
+          "transliteration": "ki",
+          "meaning": "for, because",
+          "syllables": [{ "text": "KI", "stressed": true }],
+          "root": "כ-י",
+          "rootMeaning": "connective particle — for, because, that, indeed",
+          "rootFamily": [],
+          "grammarNote": "The second כִּי in the Psalm — and now it means for/because again, giving the reason for every command in verses 1 through 4. The answer to why: because the LORD is good.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "טוֹב",
+          "transliteration": "tov",
+          "meaning": "good, goodness",
+          "syllables": [{ "text": "TOV", "stressed": true }],
+          "root": "ט-ו-ב",
+          "rootMeaning": "good, beautiful, beneficial",
+          "rootFamily": [
+            {
+              "hebrew": "טוֹבָה",
+              "transliteration": "to-VAH",
+              "meaning": "goodness, good thing"
+            },
+            {
+              "hebrew": "הֵיטִיב",
+              "transliteration": "hey-TIV",
+              "meaning": "he did good, he acted well"
+            }
+          ],
+          "grammarNote": "An adjective as predicate — כִּי טוֹב יְהוָה means for the LORD is good. The adjective comes before the noun for emphasis. You learned טוֹב in Vocab Lesson 4b.",
+          "conceptTag": null,
+          "commentary": [
+            {
+              "source": "Rashi",
+              "text": "The Psalm does not say he is powerful, or great, or mighty — though all of those are true. It says he is good. That is the ground of worship."
+            }
+          ]
+        },
+        {
+          "hebrew": "יְהוָה",
+          "transliteration": "Adonai",
+          "meaning": "the LORD",
+          "syllables": [
+            { "text": "a", "stressed": false },
+            { "text": "do", "stressed": false },
+            { "text": "NAI", "stressed": true }
+          ],
+          "root": "ה-ו-ה",
+          "rootMeaning": "to be — the self-existent one",
+          "rootFamily": [
+            {
+              "hebrew": "יָהּ",
+              "transliteration": "YAH",
+              "meaning": "short form of the divine name"
+            }
+          ],
+          "grammarNote": "Third and final occurrence of the divine name in Psalm 100.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "לְעֹלָם",
+          "transliteration": "le-o-LAM",
+          "meaning": "forever",
+          "syllables": [
+            { "text": "le", "stressed": false },
+            { "text": "o", "stressed": false },
+            { "text": "LAM", "stressed": true }
+          ],
+          "root": "ע-ו-ל",
+          "rootMeaning": "eternity, age — that which stretches beyond sight",
+          "rootFamily": [
+            {
+              "hebrew": "עוֹלָם",
+              "transliteration": "o-LAM",
+              "meaning": "eternity, age, world (base form)"
+            },
+            {
+              "hebrew": "לְעוֹלָם וָעֶד",
+              "transliteration": "le-o-LAM va-ED",
+              "meaning": "forever and ever"
+            }
+          ],
+          "grammarNote": "לְ (for) + עוֹלָם (eternity). You saw this at the end of Psalm 117 — same phrase, same meaning. It is not the end of the sentence here but flows directly into the next phrase.",
+          "conceptTag": "attached-preposition",
+          "commentary": []
+        },
+        {
+          "hebrew": "חַסְדּוֹ",
+          "transliteration": "khas-DO",
+          "meaning": "his steadfast love",
+          "syllables": [
+            { "text": "khas", "stressed": false },
+            { "text": "DO", "stressed": true }
+          ],
+          "root": "ח-ס-ד",
+          "rootMeaning": "steadfast love, covenant loyalty",
+          "rootFamily": [
+            {
+              "hebrew": "חֶסֶד",
+              "transliteration": "KHE-sed",
+              "meaning": "steadfast love (base form)"
+            },
+            {
+              "hebrew": "חָסִיד",
+              "transliteration": "kha-SID",
+              "meaning": "one who embodies חֶסֶד"
+            }
+          ],
+          "grammarNote": "חֶסֶד (steadfast love) + וֹ (his). You saw this exact form in Psalm 117:2 — his love was mighty over us there. Here it endures forever.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": []
+        },
+        {
+          "hebrew": "וְעַד",
+          "transliteration": "ve-AD",
+          "meaning": "and through, and to",
+          "syllables": [
+            { "text": "ve", "stressed": false },
+            { "text": "AD", "stressed": true }
+          ],
+          "root": "ע-ד",
+          "rootMeaning": "until, as far as, through",
+          "rootFamily": [
+            {
+              "hebrew": "עַד",
+              "transliteration": "AD",
+              "meaning": "until, as far as"
+            },
+            {
+              "hebrew": "לְעוֹלָם וָעֶד",
+              "transliteration": "le-o-LAM va-ED",
+              "meaning": "forever and ever"
+            }
+          ],
+          "grammarNote": "וְ (and) + עַד (through/until) — extending the reach of faithfulness through time into the phrase that follows.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "דֹּר",
+          "transliteration": "dor",
+          "meaning": "generation",
+          "syllables": [{ "text": "DOR", "stressed": true }],
+          "root": "ד-ו-ר",
+          "rootMeaning": "generation, a circle of time",
+          "rootFamily": [
+            {
+              "hebrew": "דּוֹר",
+              "transliteration": "DOR",
+              "meaning": "generation (standard form)"
+            }
+          ],
+          "grammarNote": "First word of the phrase דֹּר וָדֹר — generation and generation. You learned דּוֹר in Vocab Lesson 4b.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "וָדֹר",
+          "transliteration": "va-DOR",
+          "meaning": "and generation",
+          "syllables": [
+            { "text": "va", "stressed": false },
+            { "text": "DOR", "stressed": true }
+          ],
+          "root": "ד-ו-ר",
+          "rootMeaning": "generation",
+          "rootFamily": [],
+          "grammarNote": "וְ (and) + דֹּר — the prefix becomes וָ here. The repetition enacts what it says: the phrase keeps going, just as the generations keep going.",
+          "conceptTag": null,
+          "commentary": []
+        },
+        {
+          "hebrew": "אֱמוּנָתוֹ",
+          "transliteration": "e-mu-na-TO",
+          "meaning": "his faithfulness",
+          "syllables": [
+            { "text": "e", "stressed": false },
+            { "text": "mu", "stressed": false },
+            { "text": "na", "stressed": false },
+            { "text": "TO", "stressed": true }
+          ],
+          "root": "א-מ-נ",
+          "rootMeaning": "firm, reliable, established — the root of Amen",
+          "rootFamily": [
+            {
+              "hebrew": "אֱמוּנָה",
+              "transliteration": "e-mu-NAH",
+              "meaning": "faithfulness (base form)"
+            },
+            {
+              "hebrew": "אֱמֶת",
+              "transliteration": "e-MET",
+              "meaning": "truth, faithfulness"
+            },
+            {
+              "hebrew": "אָמֵן",
+              "transliteration": "a-MEN",
+              "meaning": "truly, so be it"
+            }
+          ],
+          "grammarNote": "אֱמוּנָה (faithfulness) + וֹ (his). Same root as אֱמֶת from Psalm 117 — the bedrock quality that does not change. The Psalm ends here, quietly, on this word.",
+          "conceptTag": "pronominal-suffix-noun",
+          "commentary": [
+            {
+              "source": "MetzudatDavid",
+              "text": "The Psalm closes on אֱמוּנָתוֹ — his faithfulness. Not power, not greatness. Reliability. Generation after generation, he is the same. That is what makes all the commands of the Psalm worth keeping."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "vocab-stage1-small-words-a",
+  "type": "vocab",
+  "title": "Small Words — Part 1",
+  "description": "Five tiny words that appear on almost every line of every Psalm. Most attach directly to the word they belong to rather than standing alone. Master these and a huge amount of Hebrew text will start to feel familiar.",
+  "stage": 1,
+  "targetPsalm": 100,
+  "order": 3,
+  "published": true,
+
+  "words": [
+    {
+      "hebrew": "וְ / וּ",
+      "transliteration": "ve / u",
+      "meaning": "and",
+      "note": "The most common word in the Hebrew Bible — and it almost never stands alone. וְ attaches directly to the front of the next word as a prefix. It becomes וּ before certain consonants and וָ in some contexts, but it always means and. Biblical Hebrew loves to chain things together with וְ in a way English finds repetitive — Genesis 1 uses it to list every act of creation: and God said... and there was... and God saw... The Psalms do the same, building momentum through accumulated ands. When you see a word beginning with וְ or וּ, the first thing to ask is: what is being joined to what? You have already seen it in Psalm 117: וֶאֱמֶת — and the faithfulness.",
+      "syllables": [{ "text": "ve", "stressed": false }]
+    },
+    {
+      "hebrew": "לְ",
+      "transliteration": "le",
+      "meaning": "to, for, belonging to",
+      "note": "לְ attaches as a prefix and covers a range of meanings English spreads across several prepositions. It can show direction (go to the temple), purpose (made for praise), or possession (belonging to David). The Psalm headings often begin לְדָוִד — to David, of David, or belonging to David — one prefix doing the work of attribution. לְעוֹלָם, which you will encounter constantly in the Psalms, means forever — לְ combined with עוֹלָם (eternity). Psalm 117 ends with it: וֶאֱמֶת יְהוָה לְעוֹלָם — the faithfulness of the LORD endures forever. When you see a word beginning with לְ, the real word starts at the second letter.",
+      "syllables": [{ "text": "le", "stressed": false }]
+    },
+    {
+      "hebrew": "בְּ",
+      "transliteration": "be",
+      "meaning": "in, with, by, through",
+      "note": "Like לְ, בְּ attaches as a prefix and covers ground that English spreads across multiple prepositions — in a place (in the house), with something (with his hand), by means of (by his word), at a time (in the morning). Psalm 23 opens with בִּנְאוֹת דֶּשֶׁא — in green pastures. Psalm 100, your next reading goal, uses it in בֹּאוּ לְפָנָיו בִּרְנָנָה — come before him with singing. Learning to spot בְּ as a prefix quickly is one of the most useful reading skills you can develop — once you see it, you know the real word starts at the second letter.",
+      "syllables": [{ "text": "be", "stressed": false }]
+    },
+    {
+      "hebrew": "לֹא",
+      "transliteration": "lo",
+      "meaning": "not, no",
+      "note": "The standard Hebrew negation for verbs and most statements. לֹא goes before the verb it negates and its meaning is absolute — not sometimes, not rarely, but not at all. This matters enormously in the Psalms when God is the subject: he does not sleep, he does not forget, he does not abandon. לֹא is the word doing all that reassuring work. Psalm 121, which you will read in Stage 3, uses לֹא four times in quick succession — he will not let your foot slip, he who keeps you will not slumber, the LORD will not let harm reach you. The repeated negation builds a rhythm of total protection. Do not confuse לֹא (not) with לוֹ (to him) — same sound, different spelling, very different meaning.",
+      "syllables": [{ "text": "LO", "stressed": true }]
+    },
+    {
+      "hebrew": "אֶת",
+      "transliteration": "et",
+      "meaning": "direct object marker — untranslated",
+      "note": "אֶת has no English equivalent because English does not need it. In Hebrew, when a verb acts directly on a definite object, אֶת appears before that object to mark the grammatical relationship. It is invisible in translation but essential in reading. הַלְלוּ אֶת יְהוָה — Praise (הַלְלוּ) + direct object marker (אֶת) + the LORD (יְהוָה). Without אֶת the sentence would still make sense contextually, but with it the structure is unambiguous. You will see אֶת on almost every page of Hebrew scripture. Its only job is to point at the direct object and say: this is what the verb is acting on. Do not try to translate it — recognize it and move on to the word that follows.",
+      "syllables": [{ "text": "et", "stressed": false }]
+    }
+  ],
+
+  "quiz": [
+    {
+      "type": "vocab-freetext",
+      "direction": "hebrew-to-english",
+      "hebrew": "וְ",
+      "question": "This prefix attaches to the front of words throughout the Psalms. Type its meaning.",
+      "acceptedAnswers": ["and", "and also"],
+      "hint": "It is the most common word in the Hebrew Bible.",
+      "explanation": "וְ means and — the most common word in all of Hebrew scripture. It almost never stands alone. When you see a word beginning with וְ or וּ, and is being added to what came before. You already saw it in Psalm 117: וֶאֱמֶת — and the faithfulness."
+    },
+    {
+      "type": "vocab-special",
+      "question": "לְדָוִד appears at the top of many Psalms. You know לְ means to, for, or belonging to. דָּוִד means David. What does לְדָוִד mean?",
+      "context": "Psalm headings use this phrase constantly — Psalm 23, Psalm 51, Psalm 139 all begin with it.",
+      "options": [
+        "from David",
+        "about David",
+        "of David / belonging to David",
+        "like David"
+      ],
+      "correct": 2,
+      "explanation": "לְדָוִד means of David or belonging to David — לְ (to/for/belonging to) + דָּוִד (David). It appears in the heading of 73 Psalms. It may mean David wrote it, it was dedicated to him, or it belongs to a collection associated with him. The prefix לְ is doing all that work with one letter."
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 117,
+      "verseNumber": 1,
+      "hebrew": "הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים",
+      "english": "Praise the LORD, all nations — acclaim him, all peoples",
+      "highlightWord": "אֶת",
+      "question": "The highlighted word אֶת appears between הַלְלוּ (praise!) and יְהוָה (the LORD). What is its job?",
+      "options": [
+        "It means and — connecting praise to what follows",
+        "It means the — like a definite article before יְהוָה",
+        "It marks יְהוָה as the direct object of the verb praise",
+        "It means to — showing the direction of praise"
+      ],
+      "correct": 2,
+      "explanation": "אֶת marks יְהוָה as the direct object — the thing being praised. Praise (הַלְלוּ) + direct object marker (אֶת) + the LORD (יְהוָה). The other options are wrong: and would be וְ, the would be הַ, to would be לְ. אֶת has one job only."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "hebrew-to-english",
+      "hebrew": "לֹא",
+      "question": "What does this word mean?",
+      "options": ["and", "to, for", "not, no", "in, with"],
+      "correct": 2
+    },
+    {
+      "type": "vocab-context",
+      "psalmNumber": 100,
+      "verseNumber": 3,
+      "hebrew": "דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים לֹא אֲנַחְנוּ עָשִׂינוּ וְלוֹ אֲנַחְנוּ עַמּוֹ",
+      "english": "Know that the LORD — he is God. It is he who made us, and we are his — his people",
+      "highlightWord": "לֹא",
+      "question": "This is from Psalm 100 — your next reading goal. The highlighted לֹא appears in the middle of the verse. What is it doing here?",
+      "options": [
+        "It means and — joining two phrases",
+        "It means not — negating what follows",
+        "It means to him — showing ownership",
+        "It means for — introducing a reason"
+      ],
+      "correct": 1,
+      "explanation": "לֹא here means not — it is negating the phrase that follows. The verse is saying: it is he who made us, not we ourselves. This is Psalm 100's central theological claim — we did not make ourselves, God did. לֹא is carrying that entire contrast. Note: do not confuse לֹא (not, written with aleph) with לוֹ (to him, written with vav) — same sound, different spelling, completely different meaning."
+    },
+    {
+      "type": "vocab-special",
+      "question": "לְעוֹלָם ends Psalm 117 and appears in dozens of Psalms. You know לְ means to or for, and עוֹלָם means eternity or age. What does לְעוֹלָם mean?",
+      "context": "You already saw it in Psalm 117: וֶאֱמֶת יְהוָה לְעוֹלָם.",
+      "options": [
+        "to the world",
+        "for the people",
+        "forever, for eternity",
+        "to the name"
+      ],
+      "correct": 2,
+      "explanation": "לְעוֹלָם means forever — לְ (to/for) + עוֹלָם (eternity, age, world). It is one of the most repeated phrases in the Psalter. Psalm 136 repeats כִּי לְעוֹלָם חַסְדּוֹ — for his steadfast love endures forever — 26 times, once at the end of every verse. Once you know לְעוֹלָם you will see it everywhere."
+    },
+    {
+      "type": "vocab-identify",
+      "direction": "english-to-hebrew",
+      "hebrew": "בְּ",
+      "question": "Which prefix means 'in, with, by'?",
+      "options": ["לְ", "וְ", "בְּ", "מִ"],
+      "correct": 2
+    },
+    {
+      "type": "vocab-freetext",
+      "direction": "hebrew-to-english",
+      "hebrew": "אֶת",
+      "question": "אֶת appears constantly in Hebrew but has no English translation. What is its grammatical job?",
+      "acceptedAnswers": [
+        "direct object marker",
+        "marks the direct object",
+        "object marker",
+        "marks the object",
+        "marks what the verb acts on",
+        "marks the definite direct object"
+      ],
+      "hint": "It appears between a verb and the thing that verb is acting on.",
+      "explanation": "אֶת is the direct object marker — it signals that the word following it is the direct object of the verb. It has no English translation. Recognize it, note what follows it, and move on. The word after אֶת is always what the verb is doing something to."
+    }
+  ]
+}
